@@ -1,0 +1,251 @@
+{
+  "hardware": "CPU (Intel64 Family 6 Model 183 Stepping 1, GenuineIntel)",
+  "seed": 42,
+  "split_hash": "0cbdaa02fbf1",
+  "embedding_extraction_sec": 284.2891,
+  "experiments": [
+    {
+      "adim": "Adim 5 (EN Baz)",
+      "girdi": "Food-101 20 sinif; dev=400, test=1000",
+      "model_ve_agirlik_surumu": "openai/clip-vit-base-patch16 (transformers==4.57.6, torch==2.13.0+cpu)",
+      "parametre": {
+        "template": "{}",
+        "lang": "en",
+        "device": "CPU (Intel64 Family 6 Model 183 Stepping 1, GenuineIntel)"
+      },
+      "cikti": {
+        "dev_accuracy": 0.94,
+        "dev_macro_f1": 0.94,
+        "test_accuracy": 0.952,
+        "test_macro_f1": 0.9523,
+        "duration_sec": 0.1769
+      },
+      "yorum": "Adim 3 en iyi Ingilizce sablonun dev ve kontrol kumesi olcumleri."
+    },
+    {
+      "adim": "Adim 5 (TR vs. EN)",
+      "girdi": "Food-101 20 sinif Turkce adlari; dev=400, test=1000",
+      "model_ve_agirlik_surumu": "openai/clip-vit-base-patch16 (transformers==4.57.6, torch==2.13.0+cpu)",
+      "parametre": {
+        "template": "{}",
+        "lang": "tr",
+        "device": "CPU (Intel64 Family 6 Model 183 Stepping 1, GenuineIntel)"
+      },
+      "cikti": {
+        "dev_accuracy": 0.5175,
+        "dev_macro_f1": 0.4231,
+        "test_accuracy": 0.512,
+        "test_macro_f1": 0.429,
+        "diff_acc_tr_minus_en": -0.44,
+        "diff_f1_tr_minus_en": -0.5233,
+        "most_degraded_classes": [
+          {
+            "class": "creme_brulee",
+            "tr_name": "krem brüle",
+            "en_acc": 0.98,
+            "tr_acc": 0.0,
+            "diff_tr_minus_en": -0.98
+          },
+          {
+            "class": "oysters",
+            "tr_name": "istiridye",
+            "en_acc": 1.0,
+            "tr_acc": 0.02,
+            "diff_tr_minus_en": -0.98
+          },
+          {
+            "class": "pork_chop",
+            "tr_name": "domuz pirzolası",
+            "en_acc": 0.98,
+            "tr_acc": 0.0,
+            "diff_tr_minus_en": -0.98
+          },
+          {
+            "class": "escargots",
+            "tr_name": "salyangoz yemeği",
+            "en_acc": 0.94,
+            "tr_acc": 0.0,
+            "diff_tr_minus_en": -0.94
+          },
+          {
+            "class": "cup_cakes",
+            "tr_name": "kapkek",
+            "en_acc": 0.92,
+            "tr_acc": 0.0,
+            "diff_tr_minus_en": -0.92
+          }
+        ],
+        "duration_sec": 0.194
+      },
+      "yorum": "TR-EN dogruluk farki: -44.00%. En cok bozulan siniflar: creme_brulee (-98.00%), oysters (-98.00%), pork_chop (-98.00%)."
+    },
+    {
+      "adim": "Adim 6 (Linear Probe)",
+      "girdi": "L2-normalize CLIP ViT-B/16 gorsel gommeler (dev=400, test=1000)",
+      "model_ve_agirlik_surumu": "openai/clip-vit-base-patch16 (transformers==4.57.6, torch==2.13.0+cpu) + sklearn.LogisticRegression",
+      "parametre": {
+        "selected_C": 1.0,
+        "c_grid": [
+          0.01,
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "cv_folds": 5,
+        "seed": 42,
+        "device": "CPU (Intel64 Family 6 Model 183 Stepping 1, GenuineIntel)"
+      },
+      "cikti": {
+        "dev_cv_accuracy": 0.935,
+        "dev_cv_macro_f1": 0.9336,
+        "test_accuracy": 0.956,
+        "test_macro_f1": 0.9561,
+        "delta_vs_best_zs_acc": 0.004,
+        "cv_grid_results": [
+          {
+            "C": 0.01,
+            "cv_acc": 0.8975,
+            "cv_macro_f1": 0.8943
+          },
+          {
+            "C": 0.1,
+            "cv_acc": 0.895,
+            "cv_macro_f1": 0.8918
+          },
+          {
+            "C": 1.0,
+            "cv_acc": 0.935,
+            "cv_macro_f1": 0.9336
+          },
+          {
+            "C": 10.0,
+            "cv_acc": 0.93,
+            "cv_macro_f1": 0.9284
+          },
+          {
+            "C": 100.0,
+            "cv_acc": 0.9325,
+            "cv_macro_f1": 0.9317
+          }
+        ],
+        "duration_sec": 5.7621
+      },
+      "yorum": "Yalnizca dev CV ile C=1.0 donduruldu. En iyi zero-shot uzerindeki kontrol farki: +0.40%."
+    },
+    {
+      "adim": "D1 (k=1)",
+      "girdi": "Sinif basina k=1 dev ornegi (toplam 20), test=1000",
+      "model_ve_agirlik_surumu": "openai/clip-vit-base-patch16 (transformers==4.57.6, torch==2.13.0+cpu) + sklearn.LogisticRegression",
+      "parametre": {
+        "k_per_class": 1,
+        "frozen_C": 1.0,
+        "seed": 42,
+        "device": "CPU (Intel64 Family 6 Model 183 Stepping 1, GenuineIntel)"
+      },
+      "cikti": {
+        "dev_subset_train_accuracy": 1.0,
+        "test_accuracy": 0.694,
+        "test_macro_f1": 0.6772,
+        "duration_sec": 0.0358
+      },
+      "yorum": "k=1 ile kontrol Accuracy=69.40%, macro-F1=67.72%."
+    },
+    {
+      "adim": "D1 (k=5)",
+      "girdi": "Sinif basina k=5 dev ornegi (toplam 100), test=1000",
+      "model_ve_agirlik_surumu": "openai/clip-vit-base-patch16 (transformers==4.57.6, torch==2.13.0+cpu) + sklearn.LogisticRegression",
+      "parametre": {
+        "k_per_class": 5,
+        "frozen_C": 1.0,
+        "seed": 42,
+        "device": "CPU (Intel64 Family 6 Model 183 Stepping 1, GenuineIntel)"
+      },
+      "cikti": {
+        "dev_subset_train_accuracy": 0.99,
+        "test_accuracy": 0.857,
+        "test_macro_f1": 0.8537,
+        "duration_sec": 0.1064
+      },
+      "yorum": "k=5 ile kontrol Accuracy=85.70%, macro-F1=85.37%."
+    },
+    {
+      "adim": "D1 (k=20)",
+      "girdi": "Sinif basina k=20 dev ornegi (toplam 400), test=1000",
+      "model_ve_agirlik_surumu": "openai/clip-vit-base-patch16 (transformers==4.57.6, torch==2.13.0+cpu) + sklearn.LogisticRegression",
+      "parametre": {
+        "k_per_class": 20,
+        "frozen_C": 1.0,
+        "seed": 42,
+        "device": "CPU (Intel64 Family 6 Model 183 Stepping 1, GenuineIntel)"
+      },
+      "cikti": {
+        "dev_subset_train_accuracy": 0.9725,
+        "test_accuracy": 0.956,
+        "test_macro_f1": 0.9561,
+        "duration_sec": 0.2205
+      },
+      "yorum": "k=20 ile kontrol Accuracy=95.60%, macro-F1=95.61%."
+    },
+    {
+      "adim": "Hata Incelemesi - Sonraki Kontrol (Flip TTA)",
+      "girdi": "Ayni kontrol kumesi (test=1000); orijinal + yatay cevrilmis gomme ortalamasi",
+      "model_ve_agirlik_surumu": "openai/clip-vit-base-patch16 (transformers==4.57.6, torch==2.13.0+cpu) + dondurulmus Linear Probe (C=1.0)",
+      "parametre": {
+        "frozen_C": 1.0,
+        "tta": "horizontal_flip_avg",
+        "device": "CPU (Intel64 Family 6 Model 183 Stepping 1, GenuineIntel)"
+      },
+      "cikti": {
+        "test_accuracy": 0.955,
+        "test_macro_f1": 0.9551,
+        "delta_vs_step6_acc": -0.001,
+        "delta_vs_step6_f1": -0.001,
+        "duration_sec": 202.1625
+      },
+      "yorum": "Kadraj ve yonelim kaynakli sinir hatalarini azaltmak icin dondurulmus C uzerinde Yatay Cevirme TTA uygulandi (Accuracy farki: -0.10%)."
+    }
+  ],
+  "error_examples": [
+    {
+      "error_no": 1,
+      "source": "linear_probe",
+      "image_id": "pho/898135",
+      "original_filename": "898135.jpg",
+      "saved_path": "results/member3_d1/errors/err_1_linear_probe_true-pho_pred-miso_soup_898135.jpg",
+      "true_label": "pho",
+      "predicted_label": "miso_soup",
+      "lp_pred_confidence": 0.2197
+    },
+    {
+      "error_no": 2,
+      "source": "linear_probe",
+      "image_id": "miso_soup/3798289",
+      "original_filename": "3798289.jpg",
+      "saved_path": "results/member3_d1/errors/err_2_linear_probe_true-miso_soup_pred-hot_and_sour_soup_3798289.jpg",
+      "true_label": "miso_soup",
+      "predicted_label": "hot_and_sour_soup",
+      "lp_pred_confidence": 0.2091
+    },
+    {
+      "error_no": 3,
+      "source": "tr_zeroshot",
+      "image_id": "beef_carpaccio/1139546",
+      "original_filename": "1139546.jpg",
+      "saved_path": "results/member3_d1/errors/err_3_tr_zeroshot_true-beef_carpaccio_pred-caprese_salad_1139546.jpg",
+      "true_label": "beef_carpaccio",
+      "predicted_label": "caprese_salad",
+      "lp_pred_confidence": 0.1241
+    },
+    {
+      "error_no": 4,
+      "source": "tr_zeroshot",
+      "image_id": "beef_carpaccio/1661531",
+      "original_filename": "1661531.jpg",
+      "saved_path": "results/member3_d1/errors/err_4_tr_zeroshot_true-beef_carpaccio_pred-caprese_salad_1661531.jpg",
+      "true_label": "beef_carpaccio",
+      "predicted_label": "caprese_salad",
+      "lp_pred_confidence": 0.2541
+    }
+  ]
+}

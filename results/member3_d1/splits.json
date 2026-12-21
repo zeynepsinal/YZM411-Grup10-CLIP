@@ -1,0 +1,7030 @@
+{
+  "seed": 42,
+  "source": "origin/main (dev_samples.csv & control_samples.csv)",
+  "classes": [
+    "beef_carpaccio",
+    "beef_tartare",
+    "caesar_salad",
+    "caprese_salad",
+    "carrot_cake",
+    "cheesecake",
+    "creme_brulee",
+    "croque_madame",
+    "cup_cakes",
+    "donuts",
+    "escargots",
+    "hot_and_sour_soup",
+    "miso_soup",
+    "oysters",
+    "paella",
+    "pho",
+    "pork_chop",
+    "ramen",
+    "sashimi",
+    "strawberry_shortcake"
+  ],
+  "dev": [
+    {
+      "image_id": "beef_carpaccio/582348",
+      "path": "food-101/images/beef_carpaccio/582348.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1462959",
+      "path": "food-101/images/beef_carpaccio/1462959.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1099932",
+      "path": "food-101/images/beef_carpaccio/1099932.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/215259",
+      "path": "food-101/images/beef_carpaccio/215259.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2011605",
+      "path": "food-101/images/beef_carpaccio/2011605.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1931541",
+      "path": "food-101/images/beef_carpaccio/1931541.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1598719",
+      "path": "food-101/images/beef_carpaccio/1598719.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1420367",
+      "path": "food-101/images/beef_carpaccio/1420367.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/718060",
+      "path": "food-101/images/beef_carpaccio/718060.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3565515",
+      "path": "food-101/images/beef_carpaccio/3565515.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1351415",
+      "path": "food-101/images/beef_carpaccio/1351415.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3849063",
+      "path": "food-101/images/beef_carpaccio/3849063.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2914524",
+      "path": "food-101/images/beef_carpaccio/2914524.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1131576",
+      "path": "food-101/images/beef_carpaccio/1131576.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1126471",
+      "path": "food-101/images/beef_carpaccio/1126471.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1365596",
+      "path": "food-101/images/beef_carpaccio/1365596.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1916354",
+      "path": "food-101/images/beef_carpaccio/1916354.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1961058",
+      "path": "food-101/images/beef_carpaccio/1961058.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3323355",
+      "path": "food-101/images/beef_carpaccio/3323355.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/391119",
+      "path": "food-101/images/beef_carpaccio/391119.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_tartare/859567",
+      "path": "food-101/images/beef_tartare/859567.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1381542",
+      "path": "food-101/images/beef_tartare/1381542.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1268727",
+      "path": "food-101/images/beef_tartare/1268727.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/611123",
+      "path": "food-101/images/beef_tartare/611123.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2284181",
+      "path": "food-101/images/beef_tartare/2284181.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2559298",
+      "path": "food-101/images/beef_tartare/2559298.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1473572",
+      "path": "food-101/images/beef_tartare/1473572.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2316404",
+      "path": "food-101/images/beef_tartare/2316404.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1609607",
+      "path": "food-101/images/beef_tartare/1609607.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2944705",
+      "path": "food-101/images/beef_tartare/2944705.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2523569",
+      "path": "food-101/images/beef_tartare/2523569.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3235609",
+      "path": "food-101/images/beef_tartare/3235609.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/470251",
+      "path": "food-101/images/beef_tartare/470251.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2858086",
+      "path": "food-101/images/beef_tartare/2858086.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1931160",
+      "path": "food-101/images/beef_tartare/1931160.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2892564",
+      "path": "food-101/images/beef_tartare/2892564.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2834804",
+      "path": "food-101/images/beef_tartare/2834804.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2161586",
+      "path": "food-101/images/beef_tartare/2161586.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/672137",
+      "path": "food-101/images/beef_tartare/672137.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2486221",
+      "path": "food-101/images/beef_tartare/2486221.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "caesar_salad/2261699",
+      "path": "food-101/images/caesar_salad/2261699.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3724045",
+      "path": "food-101/images/caesar_salad/3724045.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3018574",
+      "path": "food-101/images/caesar_salad/3018574.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3717414",
+      "path": "food-101/images/caesar_salad/3717414.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2919810",
+      "path": "food-101/images/caesar_salad/2919810.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2790337",
+      "path": "food-101/images/caesar_salad/2790337.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2091636",
+      "path": "food-101/images/caesar_salad/2091636.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1724480",
+      "path": "food-101/images/caesar_salad/1724480.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3379261",
+      "path": "food-101/images/caesar_salad/3379261.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3304233",
+      "path": "food-101/images/caesar_salad/3304233.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1529400",
+      "path": "food-101/images/caesar_salad/1529400.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1282431",
+      "path": "food-101/images/caesar_salad/1282431.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1611458",
+      "path": "food-101/images/caesar_salad/1611458.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1798525",
+      "path": "food-101/images/caesar_salad/1798525.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/39437",
+      "path": "food-101/images/caesar_salad/39437.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1822164",
+      "path": "food-101/images/caesar_salad/1822164.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/709638",
+      "path": "food-101/images/caesar_salad/709638.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2987576",
+      "path": "food-101/images/caesar_salad/2987576.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3787704",
+      "path": "food-101/images/caesar_salad/3787704.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1388474",
+      "path": "food-101/images/caesar_salad/1388474.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caprese_salad/2590087",
+      "path": "food-101/images/caprese_salad/2590087.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3488008",
+      "path": "food-101/images/caprese_salad/3488008.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/110316",
+      "path": "food-101/images/caprese_salad/110316.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1664058",
+      "path": "food-101/images/caprese_salad/1664058.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2794583",
+      "path": "food-101/images/caprese_salad/2794583.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2516908",
+      "path": "food-101/images/caprese_salad/2516908.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2287630",
+      "path": "food-101/images/caprese_salad/2287630.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1342886",
+      "path": "food-101/images/caprese_salad/1342886.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2289067",
+      "path": "food-101/images/caprese_salad/2289067.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3852502",
+      "path": "food-101/images/caprese_salad/3852502.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1462515",
+      "path": "food-101/images/caprese_salad/1462515.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1501196",
+      "path": "food-101/images/caprese_salad/1501196.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/992553",
+      "path": "food-101/images/caprese_salad/992553.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3472988",
+      "path": "food-101/images/caprese_salad/3472988.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/140286",
+      "path": "food-101/images/caprese_salad/140286.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3726781",
+      "path": "food-101/images/caprese_salad/3726781.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1809604",
+      "path": "food-101/images/caprese_salad/1809604.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1819550",
+      "path": "food-101/images/caprese_salad/1819550.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/740205",
+      "path": "food-101/images/caprese_salad/740205.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3413788",
+      "path": "food-101/images/caprese_salad/3413788.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "carrot_cake/215728",
+      "path": "food-101/images/carrot_cake/215728.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3644579",
+      "path": "food-101/images/carrot_cake/3644579.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1728976",
+      "path": "food-101/images/carrot_cake/1728976.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/950494",
+      "path": "food-101/images/carrot_cake/950494.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3788121",
+      "path": "food-101/images/carrot_cake/3788121.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3805165",
+      "path": "food-101/images/carrot_cake/3805165.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3360180",
+      "path": "food-101/images/carrot_cake/3360180.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2275512",
+      "path": "food-101/images/carrot_cake/2275512.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3066223",
+      "path": "food-101/images/carrot_cake/3066223.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2033596",
+      "path": "food-101/images/carrot_cake/2033596.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1507036",
+      "path": "food-101/images/carrot_cake/1507036.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/154537",
+      "path": "food-101/images/carrot_cake/154537.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/664617",
+      "path": "food-101/images/carrot_cake/664617.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3197919",
+      "path": "food-101/images/carrot_cake/3197919.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2778031",
+      "path": "food-101/images/carrot_cake/2778031.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3148827",
+      "path": "food-101/images/carrot_cake/3148827.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3078089",
+      "path": "food-101/images/carrot_cake/3078089.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3343141",
+      "path": "food-101/images/carrot_cake/3343141.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/977706",
+      "path": "food-101/images/carrot_cake/977706.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1314300",
+      "path": "food-101/images/carrot_cake/1314300.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "cheesecake/3267422",
+      "path": "food-101/images/cheesecake/3267422.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2500180",
+      "path": "food-101/images/cheesecake/2500180.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3121053",
+      "path": "food-101/images/cheesecake/3121053.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/771569",
+      "path": "food-101/images/cheesecake/771569.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/983639",
+      "path": "food-101/images/cheesecake/983639.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3740520",
+      "path": "food-101/images/cheesecake/3740520.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/615088",
+      "path": "food-101/images/cheesecake/615088.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/911283",
+      "path": "food-101/images/cheesecake/911283.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3431093",
+      "path": "food-101/images/cheesecake/3431093.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1810204",
+      "path": "food-101/images/cheesecake/1810204.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1955517",
+      "path": "food-101/images/cheesecake/1955517.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2527038",
+      "path": "food-101/images/cheesecake/2527038.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2106674",
+      "path": "food-101/images/cheesecake/2106674.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1325649",
+      "path": "food-101/images/cheesecake/1325649.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3818887",
+      "path": "food-101/images/cheesecake/3818887.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3638819",
+      "path": "food-101/images/cheesecake/3638819.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1346462",
+      "path": "food-101/images/cheesecake/1346462.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/259259",
+      "path": "food-101/images/cheesecake/259259.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1319639",
+      "path": "food-101/images/cheesecake/1319639.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1292391",
+      "path": "food-101/images/cheesecake/1292391.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "creme_brulee/1022647",
+      "path": "food-101/images/creme_brulee/1022647.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3013565",
+      "path": "food-101/images/creme_brulee/3013565.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/530417",
+      "path": "food-101/images/creme_brulee/530417.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/380408",
+      "path": "food-101/images/creme_brulee/380408.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1337968",
+      "path": "food-101/images/creme_brulee/1337968.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1247131",
+      "path": "food-101/images/creme_brulee/1247131.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3547103",
+      "path": "food-101/images/creme_brulee/3547103.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1902865",
+      "path": "food-101/images/creme_brulee/1902865.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3288880",
+      "path": "food-101/images/creme_brulee/3288880.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2132100",
+      "path": "food-101/images/creme_brulee/2132100.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1451337",
+      "path": "food-101/images/creme_brulee/1451337.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2483715",
+      "path": "food-101/images/creme_brulee/2483715.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1225913",
+      "path": "food-101/images/creme_brulee/1225913.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2066923",
+      "path": "food-101/images/creme_brulee/2066923.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2584712",
+      "path": "food-101/images/creme_brulee/2584712.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2244875",
+      "path": "food-101/images/creme_brulee/2244875.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1600745",
+      "path": "food-101/images/creme_brulee/1600745.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2881238",
+      "path": "food-101/images/creme_brulee/2881238.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3627205",
+      "path": "food-101/images/creme_brulee/3627205.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/868866",
+      "path": "food-101/images/creme_brulee/868866.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "croque_madame/3162650",
+      "path": "food-101/images/croque_madame/3162650.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3625614",
+      "path": "food-101/images/croque_madame/3625614.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/864288",
+      "path": "food-101/images/croque_madame/864288.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3058616",
+      "path": "food-101/images/croque_madame/3058616.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3738575",
+      "path": "food-101/images/croque_madame/3738575.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1040599",
+      "path": "food-101/images/croque_madame/1040599.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/148670",
+      "path": "food-101/images/croque_madame/148670.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/13330",
+      "path": "food-101/images/croque_madame/13330.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/786819",
+      "path": "food-101/images/croque_madame/786819.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1665865",
+      "path": "food-101/images/croque_madame/1665865.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3604539",
+      "path": "food-101/images/croque_madame/3604539.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1168511",
+      "path": "food-101/images/croque_madame/1168511.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/2805261",
+      "path": "food-101/images/croque_madame/2805261.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3858928",
+      "path": "food-101/images/croque_madame/3858928.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3635913",
+      "path": "food-101/images/croque_madame/3635913.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1658623",
+      "path": "food-101/images/croque_madame/1658623.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3095416",
+      "path": "food-101/images/croque_madame/3095416.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1545236",
+      "path": "food-101/images/croque_madame/1545236.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1178047",
+      "path": "food-101/images/croque_madame/1178047.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/2494684",
+      "path": "food-101/images/croque_madame/2494684.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "cup_cakes/327591",
+      "path": "food-101/images/cup_cakes/327591.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2720483",
+      "path": "food-101/images/cup_cakes/2720483.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2503684",
+      "path": "food-101/images/cup_cakes/2503684.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/212798",
+      "path": "food-101/images/cup_cakes/212798.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2090573",
+      "path": "food-101/images/cup_cakes/2090573.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1138268",
+      "path": "food-101/images/cup_cakes/1138268.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/72335",
+      "path": "food-101/images/cup_cakes/72335.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1910813",
+      "path": "food-101/images/cup_cakes/1910813.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2975212",
+      "path": "food-101/images/cup_cakes/2975212.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2624842",
+      "path": "food-101/images/cup_cakes/2624842.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2388289",
+      "path": "food-101/images/cup_cakes/2388289.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1314065",
+      "path": "food-101/images/cup_cakes/1314065.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2720549",
+      "path": "food-101/images/cup_cakes/2720549.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/63497",
+      "path": "food-101/images/cup_cakes/63497.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/3579184",
+      "path": "food-101/images/cup_cakes/3579184.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2976787",
+      "path": "food-101/images/cup_cakes/2976787.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/793977",
+      "path": "food-101/images/cup_cakes/793977.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/375615",
+      "path": "food-101/images/cup_cakes/375615.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2635729",
+      "path": "food-101/images/cup_cakes/2635729.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1152968",
+      "path": "food-101/images/cup_cakes/1152968.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "donuts/2842",
+      "path": "food-101/images/donuts/2842.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2479096",
+      "path": "food-101/images/donuts/2479096.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2803525",
+      "path": "food-101/images/donuts/2803525.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/842575",
+      "path": "food-101/images/donuts/842575.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2341600",
+      "path": "food-101/images/donuts/2341600.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3846253",
+      "path": "food-101/images/donuts/3846253.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1634605",
+      "path": "food-101/images/donuts/1634605.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1921585",
+      "path": "food-101/images/donuts/1921585.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2912309",
+      "path": "food-101/images/donuts/2912309.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/735584",
+      "path": "food-101/images/donuts/735584.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2690174",
+      "path": "food-101/images/donuts/2690174.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/790142",
+      "path": "food-101/images/donuts/790142.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1844555",
+      "path": "food-101/images/donuts/1844555.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/554744",
+      "path": "food-101/images/donuts/554744.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/413612",
+      "path": "food-101/images/donuts/413612.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2385502",
+      "path": "food-101/images/donuts/2385502.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2827347",
+      "path": "food-101/images/donuts/2827347.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3824301",
+      "path": "food-101/images/donuts/3824301.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/100076",
+      "path": "food-101/images/donuts/100076.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2389043",
+      "path": "food-101/images/donuts/2389043.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "escargots/930278",
+      "path": "food-101/images/escargots/930278.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/809828",
+      "path": "food-101/images/escargots/809828.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2890100",
+      "path": "food-101/images/escargots/2890100.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3390260",
+      "path": "food-101/images/escargots/3390260.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2942670",
+      "path": "food-101/images/escargots/2942670.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/213546",
+      "path": "food-101/images/escargots/213546.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1748302",
+      "path": "food-101/images/escargots/1748302.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/637190",
+      "path": "food-101/images/escargots/637190.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/765214",
+      "path": "food-101/images/escargots/765214.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1025950",
+      "path": "food-101/images/escargots/1025950.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1512325",
+      "path": "food-101/images/escargots/1512325.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3065726",
+      "path": "food-101/images/escargots/3065726.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/201667",
+      "path": "food-101/images/escargots/201667.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1841437",
+      "path": "food-101/images/escargots/1841437.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/80351",
+      "path": "food-101/images/escargots/80351.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/349896",
+      "path": "food-101/images/escargots/349896.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3227747",
+      "path": "food-101/images/escargots/3227747.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1227951",
+      "path": "food-101/images/escargots/1227951.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3686263",
+      "path": "food-101/images/escargots/3686263.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2209141",
+      "path": "food-101/images/escargots/2209141.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3644289",
+      "path": "food-101/images/hot_and_sour_soup/3644289.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1321594",
+      "path": "food-101/images/hot_and_sour_soup/1321594.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1575405",
+      "path": "food-101/images/hot_and_sour_soup/1575405.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/162622",
+      "path": "food-101/images/hot_and_sour_soup/162622.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2117754",
+      "path": "food-101/images/hot_and_sour_soup/2117754.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2818182",
+      "path": "food-101/images/hot_and_sour_soup/2818182.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/879101",
+      "path": "food-101/images/hot_and_sour_soup/879101.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1633890",
+      "path": "food-101/images/hot_and_sour_soup/1633890.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/921344",
+      "path": "food-101/images/hot_and_sour_soup/921344.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2017460",
+      "path": "food-101/images/hot_and_sour_soup/2017460.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1255086",
+      "path": "food-101/images/hot_and_sour_soup/1255086.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2944868",
+      "path": "food-101/images/hot_and_sour_soup/2944868.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2920882",
+      "path": "food-101/images/hot_and_sour_soup/2920882.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2606898",
+      "path": "food-101/images/hot_and_sour_soup/2606898.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3660023",
+      "path": "food-101/images/hot_and_sour_soup/3660023.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3235380",
+      "path": "food-101/images/hot_and_sour_soup/3235380.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2946517",
+      "path": "food-101/images/hot_and_sour_soup/2946517.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1240584",
+      "path": "food-101/images/hot_and_sour_soup/1240584.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/197887",
+      "path": "food-101/images/hot_and_sour_soup/197887.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2973919",
+      "path": "food-101/images/hot_and_sour_soup/2973919.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "miso_soup/3661732",
+      "path": "food-101/images/miso_soup/3661732.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/653492",
+      "path": "food-101/images/miso_soup/653492.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1120377",
+      "path": "food-101/images/miso_soup/1120377.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1336057",
+      "path": "food-101/images/miso_soup/1336057.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/552422",
+      "path": "food-101/images/miso_soup/552422.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2991755",
+      "path": "food-101/images/miso_soup/2991755.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1618193",
+      "path": "food-101/images/miso_soup/1618193.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3136624",
+      "path": "food-101/images/miso_soup/3136624.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/180358",
+      "path": "food-101/images/miso_soup/180358.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1212375",
+      "path": "food-101/images/miso_soup/1212375.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2198902",
+      "path": "food-101/images/miso_soup/2198902.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2794146",
+      "path": "food-101/images/miso_soup/2794146.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2546757",
+      "path": "food-101/images/miso_soup/2546757.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1945665",
+      "path": "food-101/images/miso_soup/1945665.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3112941",
+      "path": "food-101/images/miso_soup/3112941.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2546648",
+      "path": "food-101/images/miso_soup/2546648.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2590209",
+      "path": "food-101/images/miso_soup/2590209.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2296477",
+      "path": "food-101/images/miso_soup/2296477.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2954059",
+      "path": "food-101/images/miso_soup/2954059.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2184758",
+      "path": "food-101/images/miso_soup/2184758.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "oysters/3008208",
+      "path": "food-101/images/oysters/3008208.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/926262",
+      "path": "food-101/images/oysters/926262.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2006965",
+      "path": "food-101/images/oysters/2006965.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1447925",
+      "path": "food-101/images/oysters/1447925.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3890520",
+      "path": "food-101/images/oysters/3890520.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/812806",
+      "path": "food-101/images/oysters/812806.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/538257",
+      "path": "food-101/images/oysters/538257.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2239253",
+      "path": "food-101/images/oysters/2239253.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1562868",
+      "path": "food-101/images/oysters/1562868.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/819705",
+      "path": "food-101/images/oysters/819705.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/259132",
+      "path": "food-101/images/oysters/259132.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/782582",
+      "path": "food-101/images/oysters/782582.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/39467",
+      "path": "food-101/images/oysters/39467.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/164365",
+      "path": "food-101/images/oysters/164365.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3736933",
+      "path": "food-101/images/oysters/3736933.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1237284",
+      "path": "food-101/images/oysters/1237284.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2806658",
+      "path": "food-101/images/oysters/2806658.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3618467",
+      "path": "food-101/images/oysters/3618467.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3158969",
+      "path": "food-101/images/oysters/3158969.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/647640",
+      "path": "food-101/images/oysters/647640.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "paella/3398069",
+      "path": "food-101/images/paella/3398069.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2506728",
+      "path": "food-101/images/paella/2506728.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1844298",
+      "path": "food-101/images/paella/1844298.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3384015",
+      "path": "food-101/images/paella/3384015.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/199617",
+      "path": "food-101/images/paella/199617.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/265807",
+      "path": "food-101/images/paella/265807.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2250991",
+      "path": "food-101/images/paella/2250991.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2596842",
+      "path": "food-101/images/paella/2596842.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/234217",
+      "path": "food-101/images/paella/234217.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3825185",
+      "path": "food-101/images/paella/3825185.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/80724",
+      "path": "food-101/images/paella/80724.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2333154",
+      "path": "food-101/images/paella/2333154.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3652874",
+      "path": "food-101/images/paella/3652874.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1061764",
+      "path": "food-101/images/paella/1061764.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/350162",
+      "path": "food-101/images/paella/350162.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1888513",
+      "path": "food-101/images/paella/1888513.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1429040",
+      "path": "food-101/images/paella/1429040.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2155970",
+      "path": "food-101/images/paella/2155970.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/915703",
+      "path": "food-101/images/paella/915703.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2933308",
+      "path": "food-101/images/paella/2933308.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "pho/351885",
+      "path": "food-101/images/pho/351885.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2537101",
+      "path": "food-101/images/pho/2537101.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/963353",
+      "path": "food-101/images/pho/963353.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/485017",
+      "path": "food-101/images/pho/485017.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3759052",
+      "path": "food-101/images/pho/3759052.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/509559",
+      "path": "food-101/images/pho/509559.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/25586",
+      "path": "food-101/images/pho/25586.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1439657",
+      "path": "food-101/images/pho/1439657.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/19947",
+      "path": "food-101/images/pho/19947.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2652008",
+      "path": "food-101/images/pho/2652008.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/220278",
+      "path": "food-101/images/pho/220278.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2931231",
+      "path": "food-101/images/pho/2931231.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1891768",
+      "path": "food-101/images/pho/1891768.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2668859",
+      "path": "food-101/images/pho/2668859.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1051805",
+      "path": "food-101/images/pho/1051805.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/905481",
+      "path": "food-101/images/pho/905481.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3807217",
+      "path": "food-101/images/pho/3807217.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1568753",
+      "path": "food-101/images/pho/1568753.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2512449",
+      "path": "food-101/images/pho/2512449.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1216057",
+      "path": "food-101/images/pho/1216057.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pork_chop/3626917",
+      "path": "food-101/images/pork_chop/3626917.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2948658",
+      "path": "food-101/images/pork_chop/2948658.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3278808",
+      "path": "food-101/images/pork_chop/3278808.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3234235",
+      "path": "food-101/images/pork_chop/3234235.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2560651",
+      "path": "food-101/images/pork_chop/2560651.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3923403",
+      "path": "food-101/images/pork_chop/3923403.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/316647",
+      "path": "food-101/images/pork_chop/316647.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/25893",
+      "path": "food-101/images/pork_chop/25893.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3843910",
+      "path": "food-101/images/pork_chop/3843910.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/515094",
+      "path": "food-101/images/pork_chop/515094.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/126281",
+      "path": "food-101/images/pork_chop/126281.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/474499",
+      "path": "food-101/images/pork_chop/474499.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1442402",
+      "path": "food-101/images/pork_chop/1442402.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2068364",
+      "path": "food-101/images/pork_chop/2068364.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/541269",
+      "path": "food-101/images/pork_chop/541269.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2084242",
+      "path": "food-101/images/pork_chop/2084242.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2354114",
+      "path": "food-101/images/pork_chop/2354114.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/678687",
+      "path": "food-101/images/pork_chop/678687.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1341764",
+      "path": "food-101/images/pork_chop/1341764.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1730537",
+      "path": "food-101/images/pork_chop/1730537.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "ramen/1578700",
+      "path": "food-101/images/ramen/1578700.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/337005",
+      "path": "food-101/images/ramen/337005.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/756517",
+      "path": "food-101/images/ramen/756517.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2537255",
+      "path": "food-101/images/ramen/2537255.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/80967",
+      "path": "food-101/images/ramen/80967.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2977201",
+      "path": "food-101/images/ramen/2977201.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/238188",
+      "path": "food-101/images/ramen/238188.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3505120",
+      "path": "food-101/images/ramen/3505120.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3729520",
+      "path": "food-101/images/ramen/3729520.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3485046",
+      "path": "food-101/images/ramen/3485046.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3192300",
+      "path": "food-101/images/ramen/3192300.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1372456",
+      "path": "food-101/images/ramen/1372456.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/457559",
+      "path": "food-101/images/ramen/457559.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1162364",
+      "path": "food-101/images/ramen/1162364.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/317067",
+      "path": "food-101/images/ramen/317067.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2616242",
+      "path": "food-101/images/ramen/2616242.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/468959",
+      "path": "food-101/images/ramen/468959.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2265810",
+      "path": "food-101/images/ramen/2265810.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/110848",
+      "path": "food-101/images/ramen/110848.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1415301",
+      "path": "food-101/images/ramen/1415301.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "sashimi/2155906",
+      "path": "food-101/images/sashimi/2155906.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2544984",
+      "path": "food-101/images/sashimi/2544984.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1552670",
+      "path": "food-101/images/sashimi/1552670.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2873934",
+      "path": "food-101/images/sashimi/2873934.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3440239",
+      "path": "food-101/images/sashimi/3440239.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1001363",
+      "path": "food-101/images/sashimi/1001363.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/625243",
+      "path": "food-101/images/sashimi/625243.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3546792",
+      "path": "food-101/images/sashimi/3546792.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3132026",
+      "path": "food-101/images/sashimi/3132026.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/291196",
+      "path": "food-101/images/sashimi/291196.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1245538",
+      "path": "food-101/images/sashimi/1245538.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1874165",
+      "path": "food-101/images/sashimi/1874165.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3448884",
+      "path": "food-101/images/sashimi/3448884.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2709939",
+      "path": "food-101/images/sashimi/2709939.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/50156",
+      "path": "food-101/images/sashimi/50156.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3342960",
+      "path": "food-101/images/sashimi/3342960.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/519310",
+      "path": "food-101/images/sashimi/519310.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3046907",
+      "path": "food-101/images/sashimi/3046907.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1212534",
+      "path": "food-101/images/sashimi/1212534.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1945233",
+      "path": "food-101/images/sashimi/1945233.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "strawberry_shortcake/1498881",
+      "path": "food-101/images/strawberry_shortcake/1498881.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2342722",
+      "path": "food-101/images/strawberry_shortcake/2342722.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3234516",
+      "path": "food-101/images/strawberry_shortcake/3234516.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2815720",
+      "path": "food-101/images/strawberry_shortcake/2815720.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3694859",
+      "path": "food-101/images/strawberry_shortcake/3694859.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2312692",
+      "path": "food-101/images/strawberry_shortcake/2312692.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1017466",
+      "path": "food-101/images/strawberry_shortcake/1017466.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2378935",
+      "path": "food-101/images/strawberry_shortcake/2378935.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/976997",
+      "path": "food-101/images/strawberry_shortcake/976997.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2489124",
+      "path": "food-101/images/strawberry_shortcake/2489124.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/5044",
+      "path": "food-101/images/strawberry_shortcake/5044.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/47609",
+      "path": "food-101/images/strawberry_shortcake/47609.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/739049",
+      "path": "food-101/images/strawberry_shortcake/739049.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3623165",
+      "path": "food-101/images/strawberry_shortcake/3623165.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/181284",
+      "path": "food-101/images/strawberry_shortcake/181284.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3440635",
+      "path": "food-101/images/strawberry_shortcake/3440635.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3803657",
+      "path": "food-101/images/strawberry_shortcake/3803657.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3593691",
+      "path": "food-101/images/strawberry_shortcake/3593691.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2834949",
+      "path": "food-101/images/strawberry_shortcake/2834949.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2746369",
+      "path": "food-101/images/strawberry_shortcake/2746369.jpg",
+      "label": "strawberry_shortcake"
+    }
+  ],
+  "test": [
+    {
+      "image_id": "beef_carpaccio/1139546",
+      "path": "food-101/images/beef_carpaccio/1139546.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2960202",
+      "path": "food-101/images/beef_carpaccio/2960202.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1661531",
+      "path": "food-101/images/beef_carpaccio/1661531.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3394024",
+      "path": "food-101/images/beef_carpaccio/3394024.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3186071",
+      "path": "food-101/images/beef_carpaccio/3186071.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3323312",
+      "path": "food-101/images/beef_carpaccio/3323312.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2874813",
+      "path": "food-101/images/beef_carpaccio/2874813.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2269439",
+      "path": "food-101/images/beef_carpaccio/2269439.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1726589",
+      "path": "food-101/images/beef_carpaccio/1726589.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2481212",
+      "path": "food-101/images/beef_carpaccio/2481212.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3034703",
+      "path": "food-101/images/beef_carpaccio/3034703.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1888322",
+      "path": "food-101/images/beef_carpaccio/1888322.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3824578",
+      "path": "food-101/images/beef_carpaccio/3824578.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/559236",
+      "path": "food-101/images/beef_carpaccio/559236.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1012548",
+      "path": "food-101/images/beef_carpaccio/1012548.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/356619",
+      "path": "food-101/images/beef_carpaccio/356619.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3806863",
+      "path": "food-101/images/beef_carpaccio/3806863.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1490425",
+      "path": "food-101/images/beef_carpaccio/1490425.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/331923",
+      "path": "food-101/images/beef_carpaccio/331923.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2294985",
+      "path": "food-101/images/beef_carpaccio/2294985.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2082170",
+      "path": "food-101/images/beef_carpaccio/2082170.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/826914",
+      "path": "food-101/images/beef_carpaccio/826914.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1488494",
+      "path": "food-101/images/beef_carpaccio/1488494.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1725022",
+      "path": "food-101/images/beef_carpaccio/1725022.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3601506",
+      "path": "food-101/images/beef_carpaccio/3601506.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2081072",
+      "path": "food-101/images/beef_carpaccio/2081072.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1309896",
+      "path": "food-101/images/beef_carpaccio/1309896.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1283655",
+      "path": "food-101/images/beef_carpaccio/1283655.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2155995",
+      "path": "food-101/images/beef_carpaccio/2155995.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1305949",
+      "path": "food-101/images/beef_carpaccio/1305949.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2107145",
+      "path": "food-101/images/beef_carpaccio/2107145.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/466766",
+      "path": "food-101/images/beef_carpaccio/466766.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2082670",
+      "path": "food-101/images/beef_carpaccio/2082670.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3048557",
+      "path": "food-101/images/beef_carpaccio/3048557.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1856680",
+      "path": "food-101/images/beef_carpaccio/1856680.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/78744",
+      "path": "food-101/images/beef_carpaccio/78744.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1189532",
+      "path": "food-101/images/beef_carpaccio/1189532.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3453461",
+      "path": "food-101/images/beef_carpaccio/3453461.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2518192",
+      "path": "food-101/images/beef_carpaccio/2518192.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2855917",
+      "path": "food-101/images/beef_carpaccio/2855917.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1391584",
+      "path": "food-101/images/beef_carpaccio/1391584.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2152088",
+      "path": "food-101/images/beef_carpaccio/2152088.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1254686",
+      "path": "food-101/images/beef_carpaccio/1254686.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2954930",
+      "path": "food-101/images/beef_carpaccio/2954930.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1937269",
+      "path": "food-101/images/beef_carpaccio/1937269.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3136478",
+      "path": "food-101/images/beef_carpaccio/3136478.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3110371",
+      "path": "food-101/images/beef_carpaccio/3110371.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/2107422",
+      "path": "food-101/images/beef_carpaccio/2107422.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/3022415",
+      "path": "food-101/images/beef_carpaccio/3022415.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_carpaccio/1657743",
+      "path": "food-101/images/beef_carpaccio/1657743.jpg",
+      "label": "beef_carpaccio"
+    },
+    {
+      "image_id": "beef_tartare/3589879",
+      "path": "food-101/images/beef_tartare/3589879.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/77161",
+      "path": "food-101/images/beef_tartare/77161.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3526635",
+      "path": "food-101/images/beef_tartare/3526635.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3432164",
+      "path": "food-101/images/beef_tartare/3432164.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1306469",
+      "path": "food-101/images/beef_tartare/1306469.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3282364",
+      "path": "food-101/images/beef_tartare/3282364.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3362395",
+      "path": "food-101/images/beef_tartare/3362395.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1585967",
+      "path": "food-101/images/beef_tartare/1585967.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3016568",
+      "path": "food-101/images/beef_tartare/3016568.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3663543",
+      "path": "food-101/images/beef_tartare/3663543.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1950230",
+      "path": "food-101/images/beef_tartare/1950230.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1571778",
+      "path": "food-101/images/beef_tartare/1571778.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2783511",
+      "path": "food-101/images/beef_tartare/2783511.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2443022",
+      "path": "food-101/images/beef_tartare/2443022.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2030974",
+      "path": "food-101/images/beef_tartare/2030974.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3377856",
+      "path": "food-101/images/beef_tartare/3377856.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3564477",
+      "path": "food-101/images/beef_tartare/3564477.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3088234",
+      "path": "food-101/images/beef_tartare/3088234.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1835611",
+      "path": "food-101/images/beef_tartare/1835611.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3553004",
+      "path": "food-101/images/beef_tartare/3553004.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2227084",
+      "path": "food-101/images/beef_tartare/2227084.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/50036",
+      "path": "food-101/images/beef_tartare/50036.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3733512",
+      "path": "food-101/images/beef_tartare/3733512.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3759541",
+      "path": "food-101/images/beef_tartare/3759541.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1208771",
+      "path": "food-101/images/beef_tartare/1208771.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/183970",
+      "path": "food-101/images/beef_tartare/183970.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/420455",
+      "path": "food-101/images/beef_tartare/420455.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1151854",
+      "path": "food-101/images/beef_tartare/1151854.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3846468",
+      "path": "food-101/images/beef_tartare/3846468.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2154686",
+      "path": "food-101/images/beef_tartare/2154686.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/257870",
+      "path": "food-101/images/beef_tartare/257870.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2021214",
+      "path": "food-101/images/beef_tartare/2021214.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1290709",
+      "path": "food-101/images/beef_tartare/1290709.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1793953",
+      "path": "food-101/images/beef_tartare/1793953.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/310170",
+      "path": "food-101/images/beef_tartare/310170.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3625647",
+      "path": "food-101/images/beef_tartare/3625647.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/537438",
+      "path": "food-101/images/beef_tartare/537438.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/502358",
+      "path": "food-101/images/beef_tartare/502358.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3472881",
+      "path": "food-101/images/beef_tartare/3472881.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2937346",
+      "path": "food-101/images/beef_tartare/2937346.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2572875",
+      "path": "food-101/images/beef_tartare/2572875.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3410583",
+      "path": "food-101/images/beef_tartare/3410583.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2781012",
+      "path": "food-101/images/beef_tartare/2781012.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1538430",
+      "path": "food-101/images/beef_tartare/1538430.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/2010656",
+      "path": "food-101/images/beef_tartare/2010656.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1526543",
+      "path": "food-101/images/beef_tartare/1526543.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/1953277",
+      "path": "food-101/images/beef_tartare/1953277.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3718617",
+      "path": "food-101/images/beef_tartare/3718617.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3092055",
+      "path": "food-101/images/beef_tartare/3092055.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "beef_tartare/3037347",
+      "path": "food-101/images/beef_tartare/3037347.jpg",
+      "label": "beef_tartare"
+    },
+    {
+      "image_id": "caesar_salad/239163",
+      "path": "food-101/images/caesar_salad/239163.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2390211",
+      "path": "food-101/images/caesar_salad/2390211.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3176445",
+      "path": "food-101/images/caesar_salad/3176445.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2647527",
+      "path": "food-101/images/caesar_salad/2647527.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2877666",
+      "path": "food-101/images/caesar_salad/2877666.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1973032",
+      "path": "food-101/images/caesar_salad/1973032.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2949157",
+      "path": "food-101/images/caesar_salad/2949157.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/517093",
+      "path": "food-101/images/caesar_salad/517093.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/848004",
+      "path": "food-101/images/caesar_salad/848004.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1050382",
+      "path": "food-101/images/caesar_salad/1050382.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3381505",
+      "path": "food-101/images/caesar_salad/3381505.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3489299",
+      "path": "food-101/images/caesar_salad/3489299.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1505913",
+      "path": "food-101/images/caesar_salad/1505913.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/826876",
+      "path": "food-101/images/caesar_salad/826876.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/550632",
+      "path": "food-101/images/caesar_salad/550632.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2909626",
+      "path": "food-101/images/caesar_salad/2909626.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3659545",
+      "path": "food-101/images/caesar_salad/3659545.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2018479",
+      "path": "food-101/images/caesar_salad/2018479.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3703325",
+      "path": "food-101/images/caesar_salad/3703325.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3293371",
+      "path": "food-101/images/caesar_salad/3293371.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2212741",
+      "path": "food-101/images/caesar_salad/2212741.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1505408",
+      "path": "food-101/images/caesar_salad/1505408.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2088906",
+      "path": "food-101/images/caesar_salad/2088906.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2579080",
+      "path": "food-101/images/caesar_salad/2579080.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1655236",
+      "path": "food-101/images/caesar_salad/1655236.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2601134",
+      "path": "food-101/images/caesar_salad/2601134.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1033867",
+      "path": "food-101/images/caesar_salad/1033867.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/823016",
+      "path": "food-101/images/caesar_salad/823016.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/52881",
+      "path": "food-101/images/caesar_salad/52881.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2018388",
+      "path": "food-101/images/caesar_salad/2018388.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2758286",
+      "path": "food-101/images/caesar_salad/2758286.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3697059",
+      "path": "food-101/images/caesar_salad/3697059.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1674298",
+      "path": "food-101/images/caesar_salad/1674298.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/277148",
+      "path": "food-101/images/caesar_salad/277148.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/150152",
+      "path": "food-101/images/caesar_salad/150152.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3261516",
+      "path": "food-101/images/caesar_salad/3261516.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/20940",
+      "path": "food-101/images/caesar_salad/20940.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3277336",
+      "path": "food-101/images/caesar_salad/3277336.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/492777",
+      "path": "food-101/images/caesar_salad/492777.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3209040",
+      "path": "food-101/images/caesar_salad/3209040.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1750307",
+      "path": "food-101/images/caesar_salad/1750307.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1651408",
+      "path": "food-101/images/caesar_salad/1651408.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2318780",
+      "path": "food-101/images/caesar_salad/2318780.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/499895",
+      "path": "food-101/images/caesar_salad/499895.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/1656483",
+      "path": "food-101/images/caesar_salad/1656483.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/2911058",
+      "path": "food-101/images/caesar_salad/2911058.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3727176",
+      "path": "food-101/images/caesar_salad/3727176.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/919693",
+      "path": "food-101/images/caesar_salad/919693.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/540853",
+      "path": "food-101/images/caesar_salad/540853.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caesar_salad/3188150",
+      "path": "food-101/images/caesar_salad/3188150.jpg",
+      "label": "caesar_salad"
+    },
+    {
+      "image_id": "caprese_salad/85310",
+      "path": "food-101/images/caprese_salad/85310.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2893373",
+      "path": "food-101/images/caprese_salad/2893373.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1584910",
+      "path": "food-101/images/caprese_salad/1584910.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1827773",
+      "path": "food-101/images/caprese_salad/1827773.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2832149",
+      "path": "food-101/images/caprese_salad/2832149.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/658272",
+      "path": "food-101/images/caprese_salad/658272.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3077405",
+      "path": "food-101/images/caprese_salad/3077405.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2353043",
+      "path": "food-101/images/caprese_salad/2353043.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1724776",
+      "path": "food-101/images/caprese_salad/1724776.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/831189",
+      "path": "food-101/images/caprese_salad/831189.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/286055",
+      "path": "food-101/images/caprese_salad/286055.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3766069",
+      "path": "food-101/images/caprese_salad/3766069.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3707452",
+      "path": "food-101/images/caprese_salad/3707452.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3450574",
+      "path": "food-101/images/caprese_salad/3450574.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1676461",
+      "path": "food-101/images/caprese_salad/1676461.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3565157",
+      "path": "food-101/images/caprese_salad/3565157.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2073105",
+      "path": "food-101/images/caprese_salad/2073105.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2280687",
+      "path": "food-101/images/caprese_salad/2280687.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3352476",
+      "path": "food-101/images/caprese_salad/3352476.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3276271",
+      "path": "food-101/images/caprese_salad/3276271.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2216979",
+      "path": "food-101/images/caprese_salad/2216979.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2400419",
+      "path": "food-101/images/caprese_salad/2400419.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/278822",
+      "path": "food-101/images/caprese_salad/278822.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2422490",
+      "path": "food-101/images/caprese_salad/2422490.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1413064",
+      "path": "food-101/images/caprese_salad/1413064.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1776696",
+      "path": "food-101/images/caprese_salad/1776696.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1738110",
+      "path": "food-101/images/caprese_salad/1738110.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1306979",
+      "path": "food-101/images/caprese_salad/1306979.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2150063",
+      "path": "food-101/images/caprese_salad/2150063.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1054299",
+      "path": "food-101/images/caprese_salad/1054299.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3017805",
+      "path": "food-101/images/caprese_salad/3017805.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2903117",
+      "path": "food-101/images/caprese_salad/2903117.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1740323",
+      "path": "food-101/images/caprese_salad/1740323.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/647966",
+      "path": "food-101/images/caprese_salad/647966.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1735558",
+      "path": "food-101/images/caprese_salad/1735558.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1020090",
+      "path": "food-101/images/caprese_salad/1020090.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/133419",
+      "path": "food-101/images/caprese_salad/133419.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3564815",
+      "path": "food-101/images/caprese_salad/3564815.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/3220459",
+      "path": "food-101/images/caprese_salad/3220459.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/129865",
+      "path": "food-101/images/caprese_salad/129865.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/620047",
+      "path": "food-101/images/caprese_salad/620047.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1311754",
+      "path": "food-101/images/caprese_salad/1311754.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1132792",
+      "path": "food-101/images/caprese_salad/1132792.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2118947",
+      "path": "food-101/images/caprese_salad/2118947.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/577920",
+      "path": "food-101/images/caprese_salad/577920.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2779260",
+      "path": "food-101/images/caprese_salad/2779260.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1772095",
+      "path": "food-101/images/caprese_salad/1772095.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/1901916",
+      "path": "food-101/images/caprese_salad/1901916.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/799571",
+      "path": "food-101/images/caprese_salad/799571.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "caprese_salad/2564767",
+      "path": "food-101/images/caprese_salad/2564767.jpg",
+      "label": "caprese_salad"
+    },
+    {
+      "image_id": "carrot_cake/3378638",
+      "path": "food-101/images/carrot_cake/3378638.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3348258",
+      "path": "food-101/images/carrot_cake/3348258.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/332664",
+      "path": "food-101/images/carrot_cake/332664.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1389512",
+      "path": "food-101/images/carrot_cake/1389512.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1142394",
+      "path": "food-101/images/carrot_cake/1142394.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2492599",
+      "path": "food-101/images/carrot_cake/2492599.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3509776",
+      "path": "food-101/images/carrot_cake/3509776.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2246937",
+      "path": "food-101/images/carrot_cake/2246937.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3832563",
+      "path": "food-101/images/carrot_cake/3832563.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/566114",
+      "path": "food-101/images/carrot_cake/566114.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1419335",
+      "path": "food-101/images/carrot_cake/1419335.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1965292",
+      "path": "food-101/images/carrot_cake/1965292.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1743623",
+      "path": "food-101/images/carrot_cake/1743623.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/172014",
+      "path": "food-101/images/carrot_cake/172014.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3061578",
+      "path": "food-101/images/carrot_cake/3061578.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2621482",
+      "path": "food-101/images/carrot_cake/2621482.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1548558",
+      "path": "food-101/images/carrot_cake/1548558.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/251354",
+      "path": "food-101/images/carrot_cake/251354.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1658580",
+      "path": "food-101/images/carrot_cake/1658580.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2033926",
+      "path": "food-101/images/carrot_cake/2033926.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/272013",
+      "path": "food-101/images/carrot_cake/272013.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/767132",
+      "path": "food-101/images/carrot_cake/767132.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/64929",
+      "path": "food-101/images/carrot_cake/64929.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1263709",
+      "path": "food-101/images/carrot_cake/1263709.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2612589",
+      "path": "food-101/images/carrot_cake/2612589.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3889387",
+      "path": "food-101/images/carrot_cake/3889387.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/790689",
+      "path": "food-101/images/carrot_cake/790689.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/558712",
+      "path": "food-101/images/carrot_cake/558712.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3126293",
+      "path": "food-101/images/carrot_cake/3126293.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/926382",
+      "path": "food-101/images/carrot_cake/926382.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1103476",
+      "path": "food-101/images/carrot_cake/1103476.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3341984",
+      "path": "food-101/images/carrot_cake/3341984.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3081204",
+      "path": "food-101/images/carrot_cake/3081204.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/48061",
+      "path": "food-101/images/carrot_cake/48061.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1046933",
+      "path": "food-101/images/carrot_cake/1046933.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1295186",
+      "path": "food-101/images/carrot_cake/1295186.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/3603179",
+      "path": "food-101/images/carrot_cake/3603179.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1903170",
+      "path": "food-101/images/carrot_cake/1903170.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/161897",
+      "path": "food-101/images/carrot_cake/161897.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2496941",
+      "path": "food-101/images/carrot_cake/2496941.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2804300",
+      "path": "food-101/images/carrot_cake/2804300.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2758948",
+      "path": "food-101/images/carrot_cake/2758948.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/179451",
+      "path": "food-101/images/carrot_cake/179451.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2466563",
+      "path": "food-101/images/carrot_cake/2466563.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/869679",
+      "path": "food-101/images/carrot_cake/869679.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/462075",
+      "path": "food-101/images/carrot_cake/462075.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2398995",
+      "path": "food-101/images/carrot_cake/2398995.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1006961",
+      "path": "food-101/images/carrot_cake/1006961.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/2446943",
+      "path": "food-101/images/carrot_cake/2446943.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "carrot_cake/1994279",
+      "path": "food-101/images/carrot_cake/1994279.jpg",
+      "label": "carrot_cake"
+    },
+    {
+      "image_id": "cheesecake/3058925",
+      "path": "food-101/images/cheesecake/3058925.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/262403",
+      "path": "food-101/images/cheesecake/262403.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2733725",
+      "path": "food-101/images/cheesecake/2733725.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/815943",
+      "path": "food-101/images/cheesecake/815943.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/526834",
+      "path": "food-101/images/cheesecake/526834.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/280106",
+      "path": "food-101/images/cheesecake/280106.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1725611",
+      "path": "food-101/images/cheesecake/1725611.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1304340",
+      "path": "food-101/images/cheesecake/1304340.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2748186",
+      "path": "food-101/images/cheesecake/2748186.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1383955",
+      "path": "food-101/images/cheesecake/1383955.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/483821",
+      "path": "food-101/images/cheesecake/483821.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1765499",
+      "path": "food-101/images/cheesecake/1765499.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1349038",
+      "path": "food-101/images/cheesecake/1349038.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3096899",
+      "path": "food-101/images/cheesecake/3096899.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/838793",
+      "path": "food-101/images/cheesecake/838793.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3358318",
+      "path": "food-101/images/cheesecake/3358318.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/568417",
+      "path": "food-101/images/cheesecake/568417.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1894630",
+      "path": "food-101/images/cheesecake/1894630.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2423972",
+      "path": "food-101/images/cheesecake/2423972.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1642445",
+      "path": "food-101/images/cheesecake/1642445.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/698205",
+      "path": "food-101/images/cheesecake/698205.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3032158",
+      "path": "food-101/images/cheesecake/3032158.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1926",
+      "path": "food-101/images/cheesecake/1926.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3049427",
+      "path": "food-101/images/cheesecake/3049427.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/827465",
+      "path": "food-101/images/cheesecake/827465.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1241400",
+      "path": "food-101/images/cheesecake/1241400.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3189126",
+      "path": "food-101/images/cheesecake/3189126.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/870163",
+      "path": "food-101/images/cheesecake/870163.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2443507",
+      "path": "food-101/images/cheesecake/2443507.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3301137",
+      "path": "food-101/images/cheesecake/3301137.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/998656",
+      "path": "food-101/images/cheesecake/998656.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3020434",
+      "path": "food-101/images/cheesecake/3020434.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2773483",
+      "path": "food-101/images/cheesecake/2773483.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2174447",
+      "path": "food-101/images/cheesecake/2174447.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1974808",
+      "path": "food-101/images/cheesecake/1974808.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1835656",
+      "path": "food-101/images/cheesecake/1835656.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3351068",
+      "path": "food-101/images/cheesecake/3351068.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3538930",
+      "path": "food-101/images/cheesecake/3538930.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/449664",
+      "path": "food-101/images/cheesecake/449664.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1914184",
+      "path": "food-101/images/cheesecake/1914184.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/197565",
+      "path": "food-101/images/cheesecake/197565.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2398894",
+      "path": "food-101/images/cheesecake/2398894.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1674131",
+      "path": "food-101/images/cheesecake/1674131.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3904520",
+      "path": "food-101/images/cheesecake/3904520.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3278890",
+      "path": "food-101/images/cheesecake/3278890.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/210991",
+      "path": "food-101/images/cheesecake/210991.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/2574796",
+      "path": "food-101/images/cheesecake/2574796.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3885479",
+      "path": "food-101/images/cheesecake/3885479.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/3692460",
+      "path": "food-101/images/cheesecake/3692460.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "cheesecake/1354889",
+      "path": "food-101/images/cheesecake/1354889.jpg",
+      "label": "cheesecake"
+    },
+    {
+      "image_id": "creme_brulee/20027",
+      "path": "food-101/images/creme_brulee/20027.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3317127",
+      "path": "food-101/images/creme_brulee/3317127.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/59461",
+      "path": "food-101/images/creme_brulee/59461.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3430334",
+      "path": "food-101/images/creme_brulee/3430334.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2925449",
+      "path": "food-101/images/creme_brulee/2925449.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1017162",
+      "path": "food-101/images/creme_brulee/1017162.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3488800",
+      "path": "food-101/images/creme_brulee/3488800.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/609637",
+      "path": "food-101/images/creme_brulee/609637.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3011870",
+      "path": "food-101/images/creme_brulee/3011870.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2000973",
+      "path": "food-101/images/creme_brulee/2000973.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/8621",
+      "path": "food-101/images/creme_brulee/8621.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3478390",
+      "path": "food-101/images/creme_brulee/3478390.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1297063",
+      "path": "food-101/images/creme_brulee/1297063.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/771155",
+      "path": "food-101/images/creme_brulee/771155.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/14138",
+      "path": "food-101/images/creme_brulee/14138.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1940227",
+      "path": "food-101/images/creme_brulee/1940227.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/13160",
+      "path": "food-101/images/creme_brulee/13160.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/787469",
+      "path": "food-101/images/creme_brulee/787469.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1303368",
+      "path": "food-101/images/creme_brulee/1303368.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/409951",
+      "path": "food-101/images/creme_brulee/409951.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/919228",
+      "path": "food-101/images/creme_brulee/919228.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1499772",
+      "path": "food-101/images/creme_brulee/1499772.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1958256",
+      "path": "food-101/images/creme_brulee/1958256.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1994075",
+      "path": "food-101/images/creme_brulee/1994075.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3315681",
+      "path": "food-101/images/creme_brulee/3315681.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1727538",
+      "path": "food-101/images/creme_brulee/1727538.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3762126",
+      "path": "food-101/images/creme_brulee/3762126.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2178815",
+      "path": "food-101/images/creme_brulee/2178815.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1723701",
+      "path": "food-101/images/creme_brulee/1723701.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3610127",
+      "path": "food-101/images/creme_brulee/3610127.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3379434",
+      "path": "food-101/images/creme_brulee/3379434.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/677377",
+      "path": "food-101/images/creme_brulee/677377.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/833976",
+      "path": "food-101/images/creme_brulee/833976.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2826303",
+      "path": "food-101/images/creme_brulee/2826303.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2758711",
+      "path": "food-101/images/creme_brulee/2758711.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1923396",
+      "path": "food-101/images/creme_brulee/1923396.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/10792",
+      "path": "food-101/images/creme_brulee/10792.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1263498",
+      "path": "food-101/images/creme_brulee/1263498.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/681815",
+      "path": "food-101/images/creme_brulee/681815.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/2488653",
+      "path": "food-101/images/creme_brulee/2488653.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/198150",
+      "path": "food-101/images/creme_brulee/198150.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/105597",
+      "path": "food-101/images/creme_brulee/105597.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1007951",
+      "path": "food-101/images/creme_brulee/1007951.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/216644",
+      "path": "food-101/images/creme_brulee/216644.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/492954",
+      "path": "food-101/images/creme_brulee/492954.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/136999",
+      "path": "food-101/images/creme_brulee/136999.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/3389323",
+      "path": "food-101/images/creme_brulee/3389323.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/672039",
+      "path": "food-101/images/creme_brulee/672039.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/1515480",
+      "path": "food-101/images/creme_brulee/1515480.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "creme_brulee/406040",
+      "path": "food-101/images/creme_brulee/406040.jpg",
+      "label": "creme_brulee"
+    },
+    {
+      "image_id": "croque_madame/2348177",
+      "path": "food-101/images/croque_madame/2348177.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/752155",
+      "path": "food-101/images/croque_madame/752155.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/873508",
+      "path": "food-101/images/croque_madame/873508.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/456573",
+      "path": "food-101/images/croque_madame/456573.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/617919",
+      "path": "food-101/images/croque_madame/617919.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1197634",
+      "path": "food-101/images/croque_madame/1197634.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/958361",
+      "path": "food-101/images/croque_madame/958361.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/231385",
+      "path": "food-101/images/croque_madame/231385.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1710465",
+      "path": "food-101/images/croque_madame/1710465.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3584334",
+      "path": "food-101/images/croque_madame/3584334.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1847521",
+      "path": "food-101/images/croque_madame/1847521.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3483945",
+      "path": "food-101/images/croque_madame/3483945.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1350454",
+      "path": "food-101/images/croque_madame/1350454.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/2294293",
+      "path": "food-101/images/croque_madame/2294293.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3921946",
+      "path": "food-101/images/croque_madame/3921946.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3096525",
+      "path": "food-101/images/croque_madame/3096525.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/670688",
+      "path": "food-101/images/croque_madame/670688.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/644072",
+      "path": "food-101/images/croque_madame/644072.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/2533388",
+      "path": "food-101/images/croque_madame/2533388.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3291289",
+      "path": "food-101/images/croque_madame/3291289.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/3857356",
+      "path": "food-101/images/croque_madame/3857356.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1519951",
+      "path": "food-101/images/croque_madame/1519951.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1799006",
+      "path": "food-101/images/croque_madame/1799006.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/630564",
+      "path": "food-101/images/croque_madame/630564.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1550392",
+      "path": "food-101/images/croque_madame/1550392.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/485454",
+      "path": "food-101/images/croque_madame/485454.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/497428",
+      "path": "food-101/images/croque_madame/497428.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1588691",
+      "path": "food-101/images/croque_madame/1588691.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/2543047",
+      "path": "food-101/images/croque_madame/2543047.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1114580",
+      "path": "food-101/images/croque_madame/1114580.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/643809",
+      "path": "food-101/images/croque_madame/643809.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/377143",
+      "path": "food-101/images/croque_madame/377143.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/2171074",
+      "path": "food-101/images/croque_madame/2171074.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/427955",
+      "path": "food-101/images/croque_madame/427955.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/767275",
+      "path": "food-101/images/croque_madame/767275.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/490897",
+      "path": "food-101/images/croque_madame/490897.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/352259",
+      "path": "food-101/images/croque_madame/352259.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/612089",
+      "path": "food-101/images/croque_madame/612089.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/766248",
+      "path": "food-101/images/croque_madame/766248.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/877679",
+      "path": "food-101/images/croque_madame/877679.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1917486",
+      "path": "food-101/images/croque_madame/1917486.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1533800",
+      "path": "food-101/images/croque_madame/1533800.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/437938",
+      "path": "food-101/images/croque_madame/437938.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/363986",
+      "path": "food-101/images/croque_madame/363986.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/137007",
+      "path": "food-101/images/croque_madame/137007.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/243636",
+      "path": "food-101/images/croque_madame/243636.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1178067",
+      "path": "food-101/images/croque_madame/1178067.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/2773698",
+      "path": "food-101/images/croque_madame/2773698.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/174753",
+      "path": "food-101/images/croque_madame/174753.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "croque_madame/1634506",
+      "path": "food-101/images/croque_madame/1634506.jpg",
+      "label": "croque_madame"
+    },
+    {
+      "image_id": "cup_cakes/1327542",
+      "path": "food-101/images/cup_cakes/1327542.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/715425",
+      "path": "food-101/images/cup_cakes/715425.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1892118",
+      "path": "food-101/images/cup_cakes/1892118.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1521619",
+      "path": "food-101/images/cup_cakes/1521619.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/3070488",
+      "path": "food-101/images/cup_cakes/3070488.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1899360",
+      "path": "food-101/images/cup_cakes/1899360.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1088005",
+      "path": "food-101/images/cup_cakes/1088005.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1298306",
+      "path": "food-101/images/cup_cakes/1298306.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/3160942",
+      "path": "food-101/images/cup_cakes/3160942.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/243088",
+      "path": "food-101/images/cup_cakes/243088.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2187203",
+      "path": "food-101/images/cup_cakes/2187203.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/424384",
+      "path": "food-101/images/cup_cakes/424384.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/56108",
+      "path": "food-101/images/cup_cakes/56108.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/206408",
+      "path": "food-101/images/cup_cakes/206408.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/913886",
+      "path": "food-101/images/cup_cakes/913886.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/3225137",
+      "path": "food-101/images/cup_cakes/3225137.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/276625",
+      "path": "food-101/images/cup_cakes/276625.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/985891",
+      "path": "food-101/images/cup_cakes/985891.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2319791",
+      "path": "food-101/images/cup_cakes/2319791.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/845001",
+      "path": "food-101/images/cup_cakes/845001.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/3057002",
+      "path": "food-101/images/cup_cakes/3057002.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1564654",
+      "path": "food-101/images/cup_cakes/1564654.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1889968",
+      "path": "food-101/images/cup_cakes/1889968.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1097999",
+      "path": "food-101/images/cup_cakes/1097999.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/3758590",
+      "path": "food-101/images/cup_cakes/3758590.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/899264",
+      "path": "food-101/images/cup_cakes/899264.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1003128",
+      "path": "food-101/images/cup_cakes/1003128.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2805350",
+      "path": "food-101/images/cup_cakes/2805350.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/588751",
+      "path": "food-101/images/cup_cakes/588751.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2904223",
+      "path": "food-101/images/cup_cakes/2904223.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/3579569",
+      "path": "food-101/images/cup_cakes/3579569.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/398453",
+      "path": "food-101/images/cup_cakes/398453.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/468414",
+      "path": "food-101/images/cup_cakes/468414.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/451222",
+      "path": "food-101/images/cup_cakes/451222.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/348246",
+      "path": "food-101/images/cup_cakes/348246.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1583626",
+      "path": "food-101/images/cup_cakes/1583626.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2238554",
+      "path": "food-101/images/cup_cakes/2238554.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2428270",
+      "path": "food-101/images/cup_cakes/2428270.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1157931",
+      "path": "food-101/images/cup_cakes/1157931.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/347803",
+      "path": "food-101/images/cup_cakes/347803.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2102248",
+      "path": "food-101/images/cup_cakes/2102248.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/3320414",
+      "path": "food-101/images/cup_cakes/3320414.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/904549",
+      "path": "food-101/images/cup_cakes/904549.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/347521",
+      "path": "food-101/images/cup_cakes/347521.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/1344662",
+      "path": "food-101/images/cup_cakes/1344662.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/67766",
+      "path": "food-101/images/cup_cakes/67766.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2018881",
+      "path": "food-101/images/cup_cakes/2018881.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/2755265",
+      "path": "food-101/images/cup_cakes/2755265.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/20377",
+      "path": "food-101/images/cup_cakes/20377.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "cup_cakes/609202",
+      "path": "food-101/images/cup_cakes/609202.jpg",
+      "label": "cup_cakes"
+    },
+    {
+      "image_id": "donuts/211626",
+      "path": "food-101/images/donuts/211626.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1781975",
+      "path": "food-101/images/donuts/1781975.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/257317",
+      "path": "food-101/images/donuts/257317.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/462570",
+      "path": "food-101/images/donuts/462570.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3014911",
+      "path": "food-101/images/donuts/3014911.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3099444",
+      "path": "food-101/images/donuts/3099444.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3312043",
+      "path": "food-101/images/donuts/3312043.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2199685",
+      "path": "food-101/images/donuts/2199685.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2649404",
+      "path": "food-101/images/donuts/2649404.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2588046",
+      "path": "food-101/images/donuts/2588046.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/857351",
+      "path": "food-101/images/donuts/857351.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3410482",
+      "path": "food-101/images/donuts/3410482.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1800883",
+      "path": "food-101/images/donuts/1800883.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2827163",
+      "path": "food-101/images/donuts/2827163.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2661496",
+      "path": "food-101/images/donuts/2661496.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/482588",
+      "path": "food-101/images/donuts/482588.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/781145",
+      "path": "food-101/images/donuts/781145.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/799820",
+      "path": "food-101/images/donuts/799820.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3733062",
+      "path": "food-101/images/donuts/3733062.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1649297",
+      "path": "food-101/images/donuts/1649297.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3322773",
+      "path": "food-101/images/donuts/3322773.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1285068",
+      "path": "food-101/images/donuts/1285068.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2091911",
+      "path": "food-101/images/donuts/2091911.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2840499",
+      "path": "food-101/images/donuts/2840499.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3350753",
+      "path": "food-101/images/donuts/3350753.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3234687",
+      "path": "food-101/images/donuts/3234687.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/317068",
+      "path": "food-101/images/donuts/317068.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2247724",
+      "path": "food-101/images/donuts/2247724.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1304537",
+      "path": "food-101/images/donuts/1304537.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/520738",
+      "path": "food-101/images/donuts/520738.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3828419",
+      "path": "food-101/images/donuts/3828419.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1873010",
+      "path": "food-101/images/donuts/1873010.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/827360",
+      "path": "food-101/images/donuts/827360.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2166009",
+      "path": "food-101/images/donuts/2166009.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1841618",
+      "path": "food-101/images/donuts/1841618.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/492552",
+      "path": "food-101/images/donuts/492552.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1728148",
+      "path": "food-101/images/donuts/1728148.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1538020",
+      "path": "food-101/images/donuts/1538020.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1065812",
+      "path": "food-101/images/donuts/1065812.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1158855",
+      "path": "food-101/images/donuts/1158855.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/191216",
+      "path": "food-101/images/donuts/191216.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/804492",
+      "path": "food-101/images/donuts/804492.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3109986",
+      "path": "food-101/images/donuts/3109986.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3898934",
+      "path": "food-101/images/donuts/3898934.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/122399",
+      "path": "food-101/images/donuts/122399.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2612410",
+      "path": "food-101/images/donuts/2612410.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/2538603",
+      "path": "food-101/images/donuts/2538603.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3213086",
+      "path": "food-101/images/donuts/3213086.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/3008531",
+      "path": "food-101/images/donuts/3008531.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "donuts/1727922",
+      "path": "food-101/images/donuts/1727922.jpg",
+      "label": "donuts"
+    },
+    {
+      "image_id": "escargots/808756",
+      "path": "food-101/images/escargots/808756.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/574829",
+      "path": "food-101/images/escargots/574829.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1394953",
+      "path": "food-101/images/escargots/1394953.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2639692",
+      "path": "food-101/images/escargots/2639692.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1425990",
+      "path": "food-101/images/escargots/1425990.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3838915",
+      "path": "food-101/images/escargots/3838915.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2655103",
+      "path": "food-101/images/escargots/2655103.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3401386",
+      "path": "food-101/images/escargots/3401386.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2882326",
+      "path": "food-101/images/escargots/2882326.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3017813",
+      "path": "food-101/images/escargots/3017813.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3110086",
+      "path": "food-101/images/escargots/3110086.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2109937",
+      "path": "food-101/images/escargots/2109937.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3661118",
+      "path": "food-101/images/escargots/3661118.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/739010",
+      "path": "food-101/images/escargots/739010.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2584668",
+      "path": "food-101/images/escargots/2584668.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3196470",
+      "path": "food-101/images/escargots/3196470.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3872378",
+      "path": "food-101/images/escargots/3872378.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3530567",
+      "path": "food-101/images/escargots/3530567.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/833623",
+      "path": "food-101/images/escargots/833623.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/27948",
+      "path": "food-101/images/escargots/27948.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2535633",
+      "path": "food-101/images/escargots/2535633.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/498949",
+      "path": "food-101/images/escargots/498949.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2954916",
+      "path": "food-101/images/escargots/2954916.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2595302",
+      "path": "food-101/images/escargots/2595302.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1501194",
+      "path": "food-101/images/escargots/1501194.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3591614",
+      "path": "food-101/images/escargots/3591614.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/637185",
+      "path": "food-101/images/escargots/637185.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2697511",
+      "path": "food-101/images/escargots/2697511.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2619627",
+      "path": "food-101/images/escargots/2619627.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1899041",
+      "path": "food-101/images/escargots/1899041.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/364726",
+      "path": "food-101/images/escargots/364726.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1862491",
+      "path": "food-101/images/escargots/1862491.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/554207",
+      "path": "food-101/images/escargots/554207.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3317999",
+      "path": "food-101/images/escargots/3317999.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1917493",
+      "path": "food-101/images/escargots/1917493.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3688869",
+      "path": "food-101/images/escargots/3688869.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3731539",
+      "path": "food-101/images/escargots/3731539.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2831284",
+      "path": "food-101/images/escargots/2831284.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2724907",
+      "path": "food-101/images/escargots/2724907.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/3292612",
+      "path": "food-101/images/escargots/3292612.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1803363",
+      "path": "food-101/images/escargots/1803363.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/977786",
+      "path": "food-101/images/escargots/977786.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2548116",
+      "path": "food-101/images/escargots/2548116.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1298161",
+      "path": "food-101/images/escargots/1298161.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/34896",
+      "path": "food-101/images/escargots/34896.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/2021108",
+      "path": "food-101/images/escargots/2021108.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1797064",
+      "path": "food-101/images/escargots/1797064.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/1909168",
+      "path": "food-101/images/escargots/1909168.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/213633",
+      "path": "food-101/images/escargots/213633.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "escargots/847189",
+      "path": "food-101/images/escargots/847189.jpg",
+      "label": "escargots"
+    },
+    {
+      "image_id": "hot_and_sour_soup/23229",
+      "path": "food-101/images/hot_and_sour_soup/23229.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/676957",
+      "path": "food-101/images/hot_and_sour_soup/676957.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/360709",
+      "path": "food-101/images/hot_and_sour_soup/360709.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2874993",
+      "path": "food-101/images/hot_and_sour_soup/2874993.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/882050",
+      "path": "food-101/images/hot_and_sour_soup/882050.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3384988",
+      "path": "food-101/images/hot_and_sour_soup/3384988.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1059163",
+      "path": "food-101/images/hot_and_sour_soup/1059163.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/520049",
+      "path": "food-101/images/hot_and_sour_soup/520049.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/583805",
+      "path": "food-101/images/hot_and_sour_soup/583805.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3568665",
+      "path": "food-101/images/hot_and_sour_soup/3568665.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2855699",
+      "path": "food-101/images/hot_and_sour_soup/2855699.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2312653",
+      "path": "food-101/images/hot_and_sour_soup/2312653.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2586074",
+      "path": "food-101/images/hot_and_sour_soup/2586074.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1004564",
+      "path": "food-101/images/hot_and_sour_soup/1004564.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2088090",
+      "path": "food-101/images/hot_and_sour_soup/2088090.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1819921",
+      "path": "food-101/images/hot_and_sour_soup/1819921.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3551753",
+      "path": "food-101/images/hot_and_sour_soup/3551753.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/998326",
+      "path": "food-101/images/hot_and_sour_soup/998326.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/519083",
+      "path": "food-101/images/hot_and_sour_soup/519083.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/615327",
+      "path": "food-101/images/hot_and_sour_soup/615327.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3859723",
+      "path": "food-101/images/hot_and_sour_soup/3859723.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2377494",
+      "path": "food-101/images/hot_and_sour_soup/2377494.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2792993",
+      "path": "food-101/images/hot_and_sour_soup/2792993.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3523658",
+      "path": "food-101/images/hot_and_sour_soup/3523658.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3509546",
+      "path": "food-101/images/hot_and_sour_soup/3509546.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2828139",
+      "path": "food-101/images/hot_and_sour_soup/2828139.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3703194",
+      "path": "food-101/images/hot_and_sour_soup/3703194.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2941351",
+      "path": "food-101/images/hot_and_sour_soup/2941351.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1578999",
+      "path": "food-101/images/hot_and_sour_soup/1578999.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2643076",
+      "path": "food-101/images/hot_and_sour_soup/2643076.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/54981",
+      "path": "food-101/images/hot_and_sour_soup/54981.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/171208",
+      "path": "food-101/images/hot_and_sour_soup/171208.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2500614",
+      "path": "food-101/images/hot_and_sour_soup/2500614.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/540927",
+      "path": "food-101/images/hot_and_sour_soup/540927.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1069789",
+      "path": "food-101/images/hot_and_sour_soup/1069789.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/70230",
+      "path": "food-101/images/hot_and_sour_soup/70230.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2005531",
+      "path": "food-101/images/hot_and_sour_soup/2005531.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3174858",
+      "path": "food-101/images/hot_and_sour_soup/3174858.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3191313",
+      "path": "food-101/images/hot_and_sour_soup/3191313.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/579593",
+      "path": "food-101/images/hot_and_sour_soup/579593.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2342896",
+      "path": "food-101/images/hot_and_sour_soup/2342896.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/3480826",
+      "path": "food-101/images/hot_and_sour_soup/3480826.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1412138",
+      "path": "food-101/images/hot_and_sour_soup/1412138.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2555526",
+      "path": "food-101/images/hot_and_sour_soup/2555526.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1312635",
+      "path": "food-101/images/hot_and_sour_soup/1312635.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2997208",
+      "path": "food-101/images/hot_and_sour_soup/2997208.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2790483",
+      "path": "food-101/images/hot_and_sour_soup/2790483.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/1063800",
+      "path": "food-101/images/hot_and_sour_soup/1063800.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/232470",
+      "path": "food-101/images/hot_and_sour_soup/232470.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "hot_and_sour_soup/2900050",
+      "path": "food-101/images/hot_and_sour_soup/2900050.jpg",
+      "label": "hot_and_sour_soup"
+    },
+    {
+      "image_id": "miso_soup/591124",
+      "path": "food-101/images/miso_soup/591124.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1345402",
+      "path": "food-101/images/miso_soup/1345402.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/276134",
+      "path": "food-101/images/miso_soup/276134.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1074122",
+      "path": "food-101/images/miso_soup/1074122.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3708317",
+      "path": "food-101/images/miso_soup/3708317.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2973273",
+      "path": "food-101/images/miso_soup/2973273.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1266536",
+      "path": "food-101/images/miso_soup/1266536.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2261281",
+      "path": "food-101/images/miso_soup/2261281.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1875871",
+      "path": "food-101/images/miso_soup/1875871.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3316198",
+      "path": "food-101/images/miso_soup/3316198.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1305892",
+      "path": "food-101/images/miso_soup/1305892.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3907466",
+      "path": "food-101/images/miso_soup/3907466.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/923836",
+      "path": "food-101/images/miso_soup/923836.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1238713",
+      "path": "food-101/images/miso_soup/1238713.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3798289",
+      "path": "food-101/images/miso_soup/3798289.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1191654",
+      "path": "food-101/images/miso_soup/1191654.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1917926",
+      "path": "food-101/images/miso_soup/1917926.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/179471",
+      "path": "food-101/images/miso_soup/179471.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/62143",
+      "path": "food-101/images/miso_soup/62143.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1108851",
+      "path": "food-101/images/miso_soup/1108851.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3242882",
+      "path": "food-101/images/miso_soup/3242882.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1622203",
+      "path": "food-101/images/miso_soup/1622203.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1903256",
+      "path": "food-101/images/miso_soup/1903256.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1489661",
+      "path": "food-101/images/miso_soup/1489661.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2762393",
+      "path": "food-101/images/miso_soup/2762393.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3362093",
+      "path": "food-101/images/miso_soup/3362093.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1444659",
+      "path": "food-101/images/miso_soup/1444659.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/305870",
+      "path": "food-101/images/miso_soup/305870.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1861636",
+      "path": "food-101/images/miso_soup/1861636.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2751030",
+      "path": "food-101/images/miso_soup/2751030.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/34591",
+      "path": "food-101/images/miso_soup/34591.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1939597",
+      "path": "food-101/images/miso_soup/1939597.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3852837",
+      "path": "food-101/images/miso_soup/3852837.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2412822",
+      "path": "food-101/images/miso_soup/2412822.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1663115",
+      "path": "food-101/images/miso_soup/1663115.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3177581",
+      "path": "food-101/images/miso_soup/3177581.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/844314",
+      "path": "food-101/images/miso_soup/844314.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/971534",
+      "path": "food-101/images/miso_soup/971534.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3577935",
+      "path": "food-101/images/miso_soup/3577935.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/731017",
+      "path": "food-101/images/miso_soup/731017.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/902182",
+      "path": "food-101/images/miso_soup/902182.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1656205",
+      "path": "food-101/images/miso_soup/1656205.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2123425",
+      "path": "food-101/images/miso_soup/2123425.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1432037",
+      "path": "food-101/images/miso_soup/1432037.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3098102",
+      "path": "food-101/images/miso_soup/3098102.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/1161640",
+      "path": "food-101/images/miso_soup/1161640.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/52370",
+      "path": "food-101/images/miso_soup/52370.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/3096726",
+      "path": "food-101/images/miso_soup/3096726.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/337524",
+      "path": "food-101/images/miso_soup/337524.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "miso_soup/2456800",
+      "path": "food-101/images/miso_soup/2456800.jpg",
+      "label": "miso_soup"
+    },
+    {
+      "image_id": "oysters/2724934",
+      "path": "food-101/images/oysters/2724934.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1402978",
+      "path": "food-101/images/oysters/1402978.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3161359",
+      "path": "food-101/images/oysters/3161359.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3575968",
+      "path": "food-101/images/oysters/3575968.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2650443",
+      "path": "food-101/images/oysters/2650443.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1040557",
+      "path": "food-101/images/oysters/1040557.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/64301",
+      "path": "food-101/images/oysters/64301.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2919381",
+      "path": "food-101/images/oysters/2919381.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/527025",
+      "path": "food-101/images/oysters/527025.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3123913",
+      "path": "food-101/images/oysters/3123913.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1670024",
+      "path": "food-101/images/oysters/1670024.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2946111",
+      "path": "food-101/images/oysters/2946111.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2696591",
+      "path": "food-101/images/oysters/2696591.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3541192",
+      "path": "food-101/images/oysters/3541192.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/761057",
+      "path": "food-101/images/oysters/761057.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/59985",
+      "path": "food-101/images/oysters/59985.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/301972",
+      "path": "food-101/images/oysters/301972.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3740978",
+      "path": "food-101/images/oysters/3740978.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1827145",
+      "path": "food-101/images/oysters/1827145.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/29503",
+      "path": "food-101/images/oysters/29503.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1953471",
+      "path": "food-101/images/oysters/1953471.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/38153",
+      "path": "food-101/images/oysters/38153.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3183463",
+      "path": "food-101/images/oysters/3183463.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3586815",
+      "path": "food-101/images/oysters/3586815.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2414007",
+      "path": "food-101/images/oysters/2414007.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3423428",
+      "path": "food-101/images/oysters/3423428.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/46301",
+      "path": "food-101/images/oysters/46301.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3235274",
+      "path": "food-101/images/oysters/3235274.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3899679",
+      "path": "food-101/images/oysters/3899679.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3094437",
+      "path": "food-101/images/oysters/3094437.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3034046",
+      "path": "food-101/images/oysters/3034046.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/767674",
+      "path": "food-101/images/oysters/767674.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/551093",
+      "path": "food-101/images/oysters/551093.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/864330",
+      "path": "food-101/images/oysters/864330.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3385898",
+      "path": "food-101/images/oysters/3385898.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2408512",
+      "path": "food-101/images/oysters/2408512.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2597963",
+      "path": "food-101/images/oysters/2597963.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2312104",
+      "path": "food-101/images/oysters/2312104.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1550150",
+      "path": "food-101/images/oysters/1550150.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2414958",
+      "path": "food-101/images/oysters/2414958.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2985600",
+      "path": "food-101/images/oysters/2985600.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/841535",
+      "path": "food-101/images/oysters/841535.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3880",
+      "path": "food-101/images/oysters/3880.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/302573",
+      "path": "food-101/images/oysters/302573.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3333406",
+      "path": "food-101/images/oysters/3333406.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3421619",
+      "path": "food-101/images/oysters/3421619.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/3658938",
+      "path": "food-101/images/oysters/3658938.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2781999",
+      "path": "food-101/images/oysters/2781999.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/2644276",
+      "path": "food-101/images/oysters/2644276.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "oysters/1102160",
+      "path": "food-101/images/oysters/1102160.jpg",
+      "label": "oysters"
+    },
+    {
+      "image_id": "paella/2619743",
+      "path": "food-101/images/paella/2619743.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2899409",
+      "path": "food-101/images/paella/2899409.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3651460",
+      "path": "food-101/images/paella/3651460.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1689030",
+      "path": "food-101/images/paella/1689030.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/339965",
+      "path": "food-101/images/paella/339965.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2541809",
+      "path": "food-101/images/paella/2541809.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/331386",
+      "path": "food-101/images/paella/331386.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3479165",
+      "path": "food-101/images/paella/3479165.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/964623",
+      "path": "food-101/images/paella/964623.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2442053",
+      "path": "food-101/images/paella/2442053.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3772674",
+      "path": "food-101/images/paella/3772674.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1093906",
+      "path": "food-101/images/paella/1093906.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1339749",
+      "path": "food-101/images/paella/1339749.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1877595",
+      "path": "food-101/images/paella/1877595.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1612720",
+      "path": "food-101/images/paella/1612720.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/230512",
+      "path": "food-101/images/paella/230512.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3410931",
+      "path": "food-101/images/paella/3410931.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1698354",
+      "path": "food-101/images/paella/1698354.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1905113",
+      "path": "food-101/images/paella/1905113.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3353529",
+      "path": "food-101/images/paella/3353529.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3029669",
+      "path": "food-101/images/paella/3029669.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2160000",
+      "path": "food-101/images/paella/2160000.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/904487",
+      "path": "food-101/images/paella/904487.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2888294",
+      "path": "food-101/images/paella/2888294.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/279182",
+      "path": "food-101/images/paella/279182.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2088342",
+      "path": "food-101/images/paella/2088342.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2342241",
+      "path": "food-101/images/paella/2342241.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3605539",
+      "path": "food-101/images/paella/3605539.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2834627",
+      "path": "food-101/images/paella/2834627.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2050645",
+      "path": "food-101/images/paella/2050645.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2121668",
+      "path": "food-101/images/paella/2121668.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3455673",
+      "path": "food-101/images/paella/3455673.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2470902",
+      "path": "food-101/images/paella/2470902.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1831525",
+      "path": "food-101/images/paella/1831525.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/752587",
+      "path": "food-101/images/paella/752587.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1745336",
+      "path": "food-101/images/paella/1745336.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1632256",
+      "path": "food-101/images/paella/1632256.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1393594",
+      "path": "food-101/images/paella/1393594.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3492231",
+      "path": "food-101/images/paella/3492231.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1544738",
+      "path": "food-101/images/paella/1544738.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1942270",
+      "path": "food-101/images/paella/1942270.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/403699",
+      "path": "food-101/images/paella/403699.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/635481",
+      "path": "food-101/images/paella/635481.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/2809000",
+      "path": "food-101/images/paella/2809000.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3662751",
+      "path": "food-101/images/paella/3662751.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/911451",
+      "path": "food-101/images/paella/911451.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/153357",
+      "path": "food-101/images/paella/153357.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3915105",
+      "path": "food-101/images/paella/3915105.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/1608190",
+      "path": "food-101/images/paella/1608190.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "paella/3598475",
+      "path": "food-101/images/paella/3598475.jpg",
+      "label": "paella"
+    },
+    {
+      "image_id": "pho/996595",
+      "path": "food-101/images/pho/996595.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/112646",
+      "path": "food-101/images/pho/112646.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2971145",
+      "path": "food-101/images/pho/2971145.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2070753",
+      "path": "food-101/images/pho/2070753.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3613959",
+      "path": "food-101/images/pho/3613959.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/921227",
+      "path": "food-101/images/pho/921227.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1385019",
+      "path": "food-101/images/pho/1385019.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3370436",
+      "path": "food-101/images/pho/3370436.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/708023",
+      "path": "food-101/images/pho/708023.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3873024",
+      "path": "food-101/images/pho/3873024.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2800269",
+      "path": "food-101/images/pho/2800269.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1226579",
+      "path": "food-101/images/pho/1226579.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/726680",
+      "path": "food-101/images/pho/726680.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1028507",
+      "path": "food-101/images/pho/1028507.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3041217",
+      "path": "food-101/images/pho/3041217.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2064403",
+      "path": "food-101/images/pho/2064403.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2777470",
+      "path": "food-101/images/pho/2777470.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2790322",
+      "path": "food-101/images/pho/2790322.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2657524",
+      "path": "food-101/images/pho/2657524.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2228386",
+      "path": "food-101/images/pho/2228386.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/15878",
+      "path": "food-101/images/pho/15878.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/990037",
+      "path": "food-101/images/pho/990037.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/18990",
+      "path": "food-101/images/pho/18990.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/670438",
+      "path": "food-101/images/pho/670438.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/819607",
+      "path": "food-101/images/pho/819607.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1265718",
+      "path": "food-101/images/pho/1265718.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/480267",
+      "path": "food-101/images/pho/480267.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1139062",
+      "path": "food-101/images/pho/1139062.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2556461",
+      "path": "food-101/images/pho/2556461.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/898135",
+      "path": "food-101/images/pho/898135.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1151446",
+      "path": "food-101/images/pho/1151446.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3070544",
+      "path": "food-101/images/pho/3070544.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/334780",
+      "path": "food-101/images/pho/334780.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3552809",
+      "path": "food-101/images/pho/3552809.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/765525",
+      "path": "food-101/images/pho/765525.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1478416",
+      "path": "food-101/images/pho/1478416.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/511460",
+      "path": "food-101/images/pho/511460.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/452762",
+      "path": "food-101/images/pho/452762.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3005433",
+      "path": "food-101/images/pho/3005433.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2107072",
+      "path": "food-101/images/pho/2107072.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1217919",
+      "path": "food-101/images/pho/1217919.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1844502",
+      "path": "food-101/images/pho/1844502.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1276052",
+      "path": "food-101/images/pho/1276052.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/2974045",
+      "path": "food-101/images/pho/2974045.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3888773",
+      "path": "food-101/images/pho/3888773.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/257397",
+      "path": "food-101/images/pho/257397.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3179971",
+      "path": "food-101/images/pho/3179971.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/3156369",
+      "path": "food-101/images/pho/3156369.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/331738",
+      "path": "food-101/images/pho/331738.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pho/1713987",
+      "path": "food-101/images/pho/1713987.jpg",
+      "label": "pho"
+    },
+    {
+      "image_id": "pork_chop/198658",
+      "path": "food-101/images/pork_chop/198658.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1707225",
+      "path": "food-101/images/pork_chop/1707225.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/288946",
+      "path": "food-101/images/pork_chop/288946.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1337951",
+      "path": "food-101/images/pork_chop/1337951.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/167996",
+      "path": "food-101/images/pork_chop/167996.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1012227",
+      "path": "food-101/images/pork_chop/1012227.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/245257",
+      "path": "food-101/images/pork_chop/245257.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/251157",
+      "path": "food-101/images/pork_chop/251157.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3470637",
+      "path": "food-101/images/pork_chop/3470637.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3124439",
+      "path": "food-101/images/pork_chop/3124439.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2567804",
+      "path": "food-101/images/pork_chop/2567804.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2086274",
+      "path": "food-101/images/pork_chop/2086274.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1081386",
+      "path": "food-101/images/pork_chop/1081386.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1928764",
+      "path": "food-101/images/pork_chop/1928764.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2071389",
+      "path": "food-101/images/pork_chop/2071389.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3551964",
+      "path": "food-101/images/pork_chop/3551964.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2069332",
+      "path": "food-101/images/pork_chop/2069332.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3531028",
+      "path": "food-101/images/pork_chop/3531028.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/554322",
+      "path": "food-101/images/pork_chop/554322.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2533736",
+      "path": "food-101/images/pork_chop/2533736.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1329391",
+      "path": "food-101/images/pork_chop/1329391.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/346088",
+      "path": "food-101/images/pork_chop/346088.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/759348",
+      "path": "food-101/images/pork_chop/759348.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2049944",
+      "path": "food-101/images/pork_chop/2049944.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3815873",
+      "path": "food-101/images/pork_chop/3815873.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3844627",
+      "path": "food-101/images/pork_chop/3844627.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3262100",
+      "path": "food-101/images/pork_chop/3262100.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3049627",
+      "path": "food-101/images/pork_chop/3049627.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3358127",
+      "path": "food-101/images/pork_chop/3358127.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3874813",
+      "path": "food-101/images/pork_chop/3874813.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1788532",
+      "path": "food-101/images/pork_chop/1788532.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2468744",
+      "path": "food-101/images/pork_chop/2468744.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1463745",
+      "path": "food-101/images/pork_chop/1463745.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2881809",
+      "path": "food-101/images/pork_chop/2881809.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1883582",
+      "path": "food-101/images/pork_chop/1883582.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3307543",
+      "path": "food-101/images/pork_chop/3307543.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1580896",
+      "path": "food-101/images/pork_chop/1580896.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2052080",
+      "path": "food-101/images/pork_chop/2052080.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/460096",
+      "path": "food-101/images/pork_chop/460096.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1541477",
+      "path": "food-101/images/pork_chop/1541477.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/658523",
+      "path": "food-101/images/pork_chop/658523.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/128842",
+      "path": "food-101/images/pork_chop/128842.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/1701057",
+      "path": "food-101/images/pork_chop/1701057.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/613608",
+      "path": "food-101/images/pork_chop/613608.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2165718",
+      "path": "food-101/images/pork_chop/2165718.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/860863",
+      "path": "food-101/images/pork_chop/860863.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/3719561",
+      "path": "food-101/images/pork_chop/3719561.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2926603",
+      "path": "food-101/images/pork_chop/2926603.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/743475",
+      "path": "food-101/images/pork_chop/743475.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "pork_chop/2486717",
+      "path": "food-101/images/pork_chop/2486717.jpg",
+      "label": "pork_chop"
+    },
+    {
+      "image_id": "ramen/186622",
+      "path": "food-101/images/ramen/186622.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/906209",
+      "path": "food-101/images/ramen/906209.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3639143",
+      "path": "food-101/images/ramen/3639143.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/576196",
+      "path": "food-101/images/ramen/576196.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/620907",
+      "path": "food-101/images/ramen/620907.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3238759",
+      "path": "food-101/images/ramen/3238759.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3270629",
+      "path": "food-101/images/ramen/3270629.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/102235",
+      "path": "food-101/images/ramen/102235.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/416921",
+      "path": "food-101/images/ramen/416921.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/94432",
+      "path": "food-101/images/ramen/94432.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/5606",
+      "path": "food-101/images/ramen/5606.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/199539",
+      "path": "food-101/images/ramen/199539.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/8764",
+      "path": "food-101/images/ramen/8764.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1095815",
+      "path": "food-101/images/ramen/1095815.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/824817",
+      "path": "food-101/images/ramen/824817.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/405268",
+      "path": "food-101/images/ramen/405268.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1684029",
+      "path": "food-101/images/ramen/1684029.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/288707",
+      "path": "food-101/images/ramen/288707.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3028451",
+      "path": "food-101/images/ramen/3028451.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3545",
+      "path": "food-101/images/ramen/3545.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2863819",
+      "path": "food-101/images/ramen/2863819.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/204137",
+      "path": "food-101/images/ramen/204137.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1698372",
+      "path": "food-101/images/ramen/1698372.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/326043",
+      "path": "food-101/images/ramen/326043.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/281142",
+      "path": "food-101/images/ramen/281142.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/3490971",
+      "path": "food-101/images/ramen/3490971.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/51639",
+      "path": "food-101/images/ramen/51639.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/293757",
+      "path": "food-101/images/ramen/293757.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1222951",
+      "path": "food-101/images/ramen/1222951.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/727622",
+      "path": "food-101/images/ramen/727622.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2464478",
+      "path": "food-101/images/ramen/2464478.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2693039",
+      "path": "food-101/images/ramen/2693039.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2413206",
+      "path": "food-101/images/ramen/2413206.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/23747",
+      "path": "food-101/images/ramen/23747.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/362163",
+      "path": "food-101/images/ramen/362163.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1283857",
+      "path": "food-101/images/ramen/1283857.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/162682",
+      "path": "food-101/images/ramen/162682.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2398250",
+      "path": "food-101/images/ramen/2398250.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2703834",
+      "path": "food-101/images/ramen/2703834.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/368853",
+      "path": "food-101/images/ramen/368853.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2947802",
+      "path": "food-101/images/ramen/2947802.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2104074",
+      "path": "food-101/images/ramen/2104074.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/357894",
+      "path": "food-101/images/ramen/357894.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/267558",
+      "path": "food-101/images/ramen/267558.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/40849",
+      "path": "food-101/images/ramen/40849.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/313648",
+      "path": "food-101/images/ramen/313648.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1085706",
+      "path": "food-101/images/ramen/1085706.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2876385",
+      "path": "food-101/images/ramen/2876385.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/1216361",
+      "path": "food-101/images/ramen/1216361.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "ramen/2339284",
+      "path": "food-101/images/ramen/2339284.jpg",
+      "label": "ramen"
+    },
+    {
+      "image_id": "sashimi/1897939",
+      "path": "food-101/images/sashimi/1897939.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2989649",
+      "path": "food-101/images/sashimi/2989649.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1401361",
+      "path": "food-101/images/sashimi/1401361.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/79501",
+      "path": "food-101/images/sashimi/79501.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1971784",
+      "path": "food-101/images/sashimi/1971784.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2563337",
+      "path": "food-101/images/sashimi/2563337.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/648425",
+      "path": "food-101/images/sashimi/648425.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3517101",
+      "path": "food-101/images/sashimi/3517101.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2779853",
+      "path": "food-101/images/sashimi/2779853.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1383708",
+      "path": "food-101/images/sashimi/1383708.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1109903",
+      "path": "food-101/images/sashimi/1109903.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3170341",
+      "path": "food-101/images/sashimi/3170341.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3118393",
+      "path": "food-101/images/sashimi/3118393.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3837876",
+      "path": "food-101/images/sashimi/3837876.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1778080",
+      "path": "food-101/images/sashimi/1778080.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3548488",
+      "path": "food-101/images/sashimi/3548488.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1460182",
+      "path": "food-101/images/sashimi/1460182.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2040563",
+      "path": "food-101/images/sashimi/2040563.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2994404",
+      "path": "food-101/images/sashimi/2994404.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1050391",
+      "path": "food-101/images/sashimi/1050391.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/713455",
+      "path": "food-101/images/sashimi/713455.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2449636",
+      "path": "food-101/images/sashimi/2449636.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/128947",
+      "path": "food-101/images/sashimi/128947.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1726059",
+      "path": "food-101/images/sashimi/1726059.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/44392",
+      "path": "food-101/images/sashimi/44392.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1372033",
+      "path": "food-101/images/sashimi/1372033.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2670241",
+      "path": "food-101/images/sashimi/2670241.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1373815",
+      "path": "food-101/images/sashimi/1373815.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3271291",
+      "path": "food-101/images/sashimi/3271291.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/41363",
+      "path": "food-101/images/sashimi/41363.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1459371",
+      "path": "food-101/images/sashimi/1459371.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/281450",
+      "path": "food-101/images/sashimi/281450.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3592170",
+      "path": "food-101/images/sashimi/3592170.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1974790",
+      "path": "food-101/images/sashimi/1974790.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2873314",
+      "path": "food-101/images/sashimi/2873314.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3541180",
+      "path": "food-101/images/sashimi/3541180.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1916174",
+      "path": "food-101/images/sashimi/1916174.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2529218",
+      "path": "food-101/images/sashimi/2529218.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2760653",
+      "path": "food-101/images/sashimi/2760653.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2698376",
+      "path": "food-101/images/sashimi/2698376.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1790599",
+      "path": "food-101/images/sashimi/1790599.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2645223",
+      "path": "food-101/images/sashimi/2645223.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/689606",
+      "path": "food-101/images/sashimi/689606.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1453088",
+      "path": "food-101/images/sashimi/1453088.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/2296191",
+      "path": "food-101/images/sashimi/2296191.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1576432",
+      "path": "food-101/images/sashimi/1576432.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3090221",
+      "path": "food-101/images/sashimi/3090221.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/852798",
+      "path": "food-101/images/sashimi/852798.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/3637596",
+      "path": "food-101/images/sashimi/3637596.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "sashimi/1411520",
+      "path": "food-101/images/sashimi/1411520.jpg",
+      "label": "sashimi"
+    },
+    {
+      "image_id": "strawberry_shortcake/3043860",
+      "path": "food-101/images/strawberry_shortcake/3043860.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/51601",
+      "path": "food-101/images/strawberry_shortcake/51601.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3042869",
+      "path": "food-101/images/strawberry_shortcake/3042869.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2310477",
+      "path": "food-101/images/strawberry_shortcake/2310477.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2577234",
+      "path": "food-101/images/strawberry_shortcake/2577234.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/84445",
+      "path": "food-101/images/strawberry_shortcake/84445.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/219189",
+      "path": "food-101/images/strawberry_shortcake/219189.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/773418",
+      "path": "food-101/images/strawberry_shortcake/773418.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1743748",
+      "path": "food-101/images/strawberry_shortcake/1743748.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3705276",
+      "path": "food-101/images/strawberry_shortcake/3705276.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1866686",
+      "path": "food-101/images/strawberry_shortcake/1866686.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/310866",
+      "path": "food-101/images/strawberry_shortcake/310866.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2336481",
+      "path": "food-101/images/strawberry_shortcake/2336481.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1850439",
+      "path": "food-101/images/strawberry_shortcake/1850439.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/702201",
+      "path": "food-101/images/strawberry_shortcake/702201.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/553244",
+      "path": "food-101/images/strawberry_shortcake/553244.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/242553",
+      "path": "food-101/images/strawberry_shortcake/242553.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1184770",
+      "path": "food-101/images/strawberry_shortcake/1184770.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2180003",
+      "path": "food-101/images/strawberry_shortcake/2180003.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/463187",
+      "path": "food-101/images/strawberry_shortcake/463187.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2720860",
+      "path": "food-101/images/strawberry_shortcake/2720860.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3734465",
+      "path": "food-101/images/strawberry_shortcake/3734465.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/589777",
+      "path": "food-101/images/strawberry_shortcake/589777.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2333211",
+      "path": "food-101/images/strawberry_shortcake/2333211.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/844054",
+      "path": "food-101/images/strawberry_shortcake/844054.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3613903",
+      "path": "food-101/images/strawberry_shortcake/3613903.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/570334",
+      "path": "food-101/images/strawberry_shortcake/570334.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/614402",
+      "path": "food-101/images/strawberry_shortcake/614402.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3568039",
+      "path": "food-101/images/strawberry_shortcake/3568039.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1655969",
+      "path": "food-101/images/strawberry_shortcake/1655969.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2837493",
+      "path": "food-101/images/strawberry_shortcake/2837493.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1173139",
+      "path": "food-101/images/strawberry_shortcake/1173139.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1574596",
+      "path": "food-101/images/strawberry_shortcake/1574596.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/289461",
+      "path": "food-101/images/strawberry_shortcake/289461.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/319500",
+      "path": "food-101/images/strawberry_shortcake/319500.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2224708",
+      "path": "food-101/images/strawberry_shortcake/2224708.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1438681",
+      "path": "food-101/images/strawberry_shortcake/1438681.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2539896",
+      "path": "food-101/images/strawberry_shortcake/2539896.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/648194",
+      "path": "food-101/images/strawberry_shortcake/648194.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2945587",
+      "path": "food-101/images/strawberry_shortcake/2945587.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/940759",
+      "path": "food-101/images/strawberry_shortcake/940759.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/1027835",
+      "path": "food-101/images/strawberry_shortcake/1027835.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3855819",
+      "path": "food-101/images/strawberry_shortcake/3855819.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/163213",
+      "path": "food-101/images/strawberry_shortcake/163213.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/2424174",
+      "path": "food-101/images/strawberry_shortcake/2424174.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/3580345",
+      "path": "food-101/images/strawberry_shortcake/3580345.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/16590",
+      "path": "food-101/images/strawberry_shortcake/16590.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/13097",
+      "path": "food-101/images/strawberry_shortcake/13097.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/268420",
+      "path": "food-101/images/strawberry_shortcake/268420.jpg",
+      "label": "strawberry_shortcake"
+    },
+    {
+      "image_id": "strawberry_shortcake/565481",
+      "path": "food-101/images/strawberry_shortcake/565481.jpg",
+      "label": "strawberry_shortcake"
+    }
+  ]
+}
