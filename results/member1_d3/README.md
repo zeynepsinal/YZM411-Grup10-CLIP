@@ -58,9 +58,7 @@ Beş görüntü bu iki sınıf arasında karıştırılmıştır. Krema, kek kat
 
 ### Sonraki Kontrol
 
-Daha açıklayıcı istemlerin sınıflandırma başarısına etkisi, mevcut deney koşulları korunarak ayrı bir deneyde ölçülebilir. Böylece istem tasarımının model performansına katkısı değerlendirilebilir.<img width="1008" height="890" alt="indir (57)" src="https://github.com/user-attachments/assets/ee8edf6a-95b1-476c-bc75-2929213a9ffe" />
-<img width="999" height="490" alt="indir (58)" src="https://github.com/user-attachments/assets/187616e8-971b-40e3-b95b-1b3913a142c0" />
-
+Daha açıklayıcı istemlerin sınıflandırma başarısına etkisi, mevcut deney koşulları korunarak ayrı bir deneyde ölçülebilir. Böylece istem tasarımının model performansına katkısı değerlendirilebilir.
 
 ## Dosyalar
 - d3_results_final.csv
