@@ -1,0 +1,10 @@
+﻿Adım,Yöntem,Ölçüt,Tahmin,Geliştirme,Kontrol,Not
+3,S1 · {},Top-1 accuracy,Yemek bağlamı veya şablon ortalaması doğruluğu artırabilir.,0.94,0.952,Geliştirmede seçildi.
+3,S2 · a photo of {},Top-1 accuracy,Yemek bağlamı veya şablon ortalaması doğruluğu artırabilir.,0.9325,,Yalnız geliştirmede değerlendirildi.
+3,"S3 · a photo of {}, a type of food.",Top-1 accuracy,Yemek bağlamı veya şablon ortalaması doğruluğu artırabilir.,0.9375,,Yalnız geliştirmede değerlendirildi.
+3,"S4 · a photo of {} / a photo of {}, a type of food. / a close-up photo of {} / a photo of a plate of {} / a photo of the dish {}",Top-1 accuracy,Yemek bağlamı veya şablon ortalaması doğruluğu artırabilir.,0.94,,Yalnız geliştirmede değerlendirildi.
+3,S1 · 20 hedef,Macro-F1,Sınıflar eşit ağırlıklı değerlendirilir.,,0.952285,20 hedef sınıfın F1 ortalaması.
+4 / D4,20 hedef,Top-1 accuracy,Sabit skorlarla yeni aday eklemek doğruluğu artırmaz.,0.94,0.952,Seçilen şablon: S1. D4'te yalnız çeldirici sayısı değişir.
+4,101 Food-101 sınıfı,Top-1 accuracy,Sabit skorlarla yeni aday eklemek doğruluğu artırmaz.,0.8375,0.865,Seçilen şablon: S1. D4'te yalnız çeldirici sayısı değişir.
+4 / D4,20 hedef + 20 çeldirici,Top-1 accuracy,Sabit skorlarla yeni aday eklemek doğruluğu artırmaz.,0.91,0.935,Seçilen şablon: S1. D4'te yalnız çeldirici sayısı değişir.
+D4,20 hedef + 80 çeldirici,Top-1 accuracy,Sabit skorlarla yeni aday eklemek doğruluğu artırmaz.,0.8525,0.883,Seçilen şablon: S1. D4'te yalnız çeldirici sayısı değişir.

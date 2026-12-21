@@ -1,0 +1,207 @@
+﻿Deney,Gerçek,Tahmin,Tür,Sayı
+20 hedef,strawberry_shortcake,cheesecake,hedef sınıf,7
+20 hedef,cup_cakes,carrot_cake,hedef sınıf,4
+20 hedef,hot_and_sour_soup,miso_soup,hedef sınıf,4
+20 hedef,ramen,pho,hedef sınıf,3
+20 hedef,ramen,hot_and_sour_soup,hedef sınıf,3
+20 hedef,caprese_salad,beef_carpaccio,hedef sınıf,2
+20 hedef,carrot_cake,cheesecake,hedef sınıf,2
+20 hedef,cheesecake,carrot_cake,hedef sınıf,2
+20 hedef,escargots,creme_brulee,hedef sınıf,2
+20 hedef,miso_soup,pho,hedef sınıf,2
+20 hedef,miso_soup,hot_and_sour_soup,hedef sınıf,2
+20 hedef,beef_carpaccio,caprese_salad,hedef sınıf,1
+20 hedef,beef_carpaccio,beef_tartare,hedef sınıf,1
+20 hedef,beef_tartare,carrot_cake,hedef sınıf,1
+20 hedef,caprese_salad,beef_tartare,hedef sınıf,1
+20 hedef,carrot_cake,pork_chop,hedef sınıf,1
+20 hedef,cheesecake,creme_brulee,hedef sınıf,1
+20 hedef,cheesecake,strawberry_shortcake,hedef sınıf,1
+20 hedef,creme_brulee,croque_madame,hedef sınıf,1
+20 hedef,donuts,strawberry_shortcake,hedef sınıf,1
+20 hedef,escargots,croque_madame,hedef sınıf,1
+20 hedef,pho,miso_soup,hedef sınıf,1
+20 hedef,pho,hot_and_sour_soup,hedef sınıf,1
+20 hedef,pho,cheesecake,hedef sınıf,1
+20 hedef,pork_chop,croque_madame,hedef sınıf,1
+20 hedef,ramen,miso_soup,hedef sınıf,1
+101 Food-101 sınıfı,cup_cakes,red_velvet_cake,diğer Food-101 sınıfı,10
+101 Food-101 sınıfı,beef_tartare,tuna_tartare,diğer Food-101 sınıfı,8
+101 Food-101 sınıfı,escargots,french_onion_soup,diğer Food-101 sınıfı,6
+101 Food-101 sınıfı,pork_chop,foie_gras,diğer Food-101 sınıfı,6
+101 Food-101 sınıfı,caprese_salad,greek_salad,diğer Food-101 sınıfı,4
+101 Food-101 sınıfı,hot_and_sour_soup,miso_soup,hedef sınıf,4
+101 Food-101 sınıfı,strawberry_shortcake,cheesecake,hedef sınıf,4
+101 Food-101 sınıfı,donuts,beignets,diğer Food-101 sınıfı,3
+101 Food-101 sınıfı,pork_chop,steak,diğer Food-101 sınıfı,3
+101 Food-101 sınıfı,pork_chop,filet_mignon,diğer Food-101 sınıfı,3
+101 Food-101 sınıfı,ramen,pho,hedef sınıf,3
+101 Food-101 sınıfı,ramen,hot_and_sour_soup,hedef sınıf,3
+101 Food-101 sınıfı,beef_carpaccio,tuna_tartare,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,beef_tartare,cheese_plate,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,caesar_salad,greek_salad,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,carrot_cake,cheesecake,hedef sınıf,2
+101 Food-101 sınıfı,cheesecake,tiramisu,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,cheesecake,carrot_cake,hedef sınıf,2
+101 Food-101 sınıfı,cheesecake,panna_cotta,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,croque_madame,eggs_benedict,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,cup_cakes,carrot_cake,hedef sınıf,2
+101 Food-101 sınıfı,hot_and_sour_soup,french_onion_soup,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,miso_soup,pho,hedef sınıf,2
+101 Food-101 sınıfı,miso_soup,hot_and_sour_soup,hedef sınıf,2
+101 Food-101 sınıfı,paella,chicken_curry,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,paella,mussels,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,pork_chop,grilled_salmon,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,strawberry_shortcake,tiramisu,diğer Food-101 sınıfı,2
+101 Food-101 sınıfı,beef_carpaccio,filet_mignon,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,beef_carpaccio,bruschetta,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,beef_carpaccio,lobster_roll_sandwich,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,beef_carpaccio,beet_salad,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,beef_tartare,bruschetta,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,caesar_salad,poutine,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,caesar_salad,club_sandwich,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,caprese_salad,bruschetta,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,caprese_salad,eggs_benedict,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,caprese_salad,beef_tartare,hedef sınıf,1
+101 Food-101 sınıfı,caprese_salad,seaweed_salad,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,caprese_salad,beef_carpaccio,hedef sınıf,1
+101 Food-101 sınıfı,carrot_cake,takoyaki,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,carrot_cake,chocolate_cake,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,carrot_cake,bread_pudding,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,cheesecake,bread_pudding,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,cheesecake,creme_brulee,hedef sınıf,1
+101 Food-101 sınıfı,cheesecake,chocolate_mousse,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,cheesecake,baklava,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,creme_brulee,panna_cotta,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,creme_brulee,omelette,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,creme_brulee,foie_gras,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,croque_madame,clam_chowder,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,cup_cakes,chocolate_mousse,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,donuts,frozen_yogurt,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,donuts,cannoli,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,donuts,takoyaki,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,escargots,grilled_salmon,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,escargots,creme_brulee,hedef sınıf,1
+101 Food-101 sınıfı,oysters,takoyaki,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,paella,huevos_rancheros,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,paella,lobster_bisque,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,paella,bread_pudding,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,paella,scallops,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,pho,miso_soup,hedef sınıf,1
+101 Food-101 sınıfı,pho,hot_and_sour_soup,hedef sınıf,1
+101 Food-101 sınıfı,pho,seaweed_salad,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,pho,tiramisu,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,pork_chop,risotto,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,pork_chop,prime_rib,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,pork_chop,baby_back_ribs,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,pork_chop,croque_madame,hedef sınıf,1
+101 Food-101 sınıfı,ramen,miso_soup,hedef sınıf,1
+101 Food-101 sınıfı,sashimi,sushi,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,strawberry_shortcake,red_velvet_cake,diğer Food-101 sınıfı,1
+101 Food-101 sınıfı,strawberry_shortcake,panna_cotta,diğer Food-101 sınıfı,1
+20 hedef + 20 çeldirici,strawberry_shortcake,cheesecake,hedef sınıf,7
+20 hedef + 20 çeldirici,cup_cakes,carrot_cake,hedef sınıf,4
+20 hedef + 20 çeldirici,hot_and_sour_soup,miso_soup,hedef sınıf,4
+20 hedef + 20 çeldirici,paella,rice pilaf,çeldirici,3
+20 hedef + 20 çeldirici,pork_chop,roast chicken,çeldirici,3
+20 hedef + 20 çeldirici,ramen,pho,hedef sınıf,3
+20 hedef + 20 çeldirici,ramen,hot_and_sour_soup,hedef sınıf,3
+20 hedef + 20 çeldirici,caprese_salad,beef_carpaccio,hedef sınıf,2
+20 hedef + 20 çeldirici,carrot_cake,cheesecake,hedef sınıf,2
+20 hedef + 20 çeldirici,cheesecake,carrot_cake,hedef sınıf,2
+20 hedef + 20 çeldirici,miso_soup,pho,hedef sınıf,2
+20 hedef + 20 çeldirici,miso_soup,hot_and_sour_soup,hedef sınıf,2
+20 hedef + 20 çeldirici,pork_chop,chicken schnitzel,çeldirici,2
+20 hedef + 20 çeldirici,beef_carpaccio,eggplant parmesan,çeldirici,1
+20 hedef + 20 çeldirici,beef_carpaccio,beef_tartare,hedef sınıf,1
+20 hedef + 20 çeldirici,beef_tartare,moussaka,çeldirici,1
+20 hedef + 20 çeldirici,caesar_salad,potato salad,çeldirici,1
+20 hedef + 20 çeldirici,caprese_salad,beef_tartare,hedef sınıf,1
+20 hedef + 20 çeldirici,carrot_cake,potato salad,çeldirici,1
+20 hedef + 20 çeldirici,cheesecake,creme_brulee,hedef sınıf,1
+20 hedef + 20 çeldirici,cheesecake,quiche lorraine,çeldirici,1
+20 hedef + 20 çeldirici,cheesecake,strawberry_shortcake,hedef sınıf,1
+20 hedef + 20 çeldirici,cheesecake,chocolate brownie,çeldirici,1
+20 hedef + 20 çeldirici,creme_brulee,rice pudding,çeldirici,1
+20 hedef + 20 çeldirici,creme_brulee,quiche lorraine,çeldirici,1
+20 hedef + 20 çeldirici,donuts,strawberry_shortcake,hedef sınıf,1
+20 hedef + 20 çeldirici,escargots,croque_madame,hedef sınıf,1
+20 hedef + 20 çeldirici,escargots,shepherd's pie,çeldirici,1
+20 hedef + 20 çeldirici,escargots,creme_brulee,hedef sınıf,1
+20 hedef + 20 çeldirici,escargots,cheese fondue,çeldirici,1
+20 hedef + 20 çeldirici,escargots,stuffed grape leaves,çeldirici,1
+20 hedef + 20 çeldirici,escargots,lentil soup,çeldirici,1
+20 hedef + 20 çeldirici,pho,miso_soup,hedef sınıf,1
+20 hedef + 20 çeldirici,pho,hot_and_sour_soup,hedef sınıf,1
+20 hedef + 20 çeldirici,pho,cheesecake,hedef sınıf,1
+20 hedef + 20 çeldirici,pork_chop,beef stew,çeldirici,1
+20 hedef + 20 çeldirici,pork_chop,meatloaf,çeldirici,1
+20 hedef + 20 çeldirici,pork_chop,croque_madame,hedef sınıf,1
+20 hedef + 20 çeldirici,ramen,miso_soup,hedef sınıf,1
+20 hedef + 80 çeldirici,pork_chop,lamb shank,çeldirici,13
+20 hedef + 80 çeldirici,caesar_salad,fattoush,çeldirici,6
+20 hedef + 80 çeldirici,pork_chop,lamb chops,çeldirici,6
+20 hedef + 80 çeldirici,strawberry_shortcake,cheesecake,hedef sınıf,6
+20 hedef + 80 çeldirici,hot_and_sour_soup,miso_soup,hedef sınıf,4
+20 hedef + 80 çeldirici,cup_cakes,carrot_cake,hedef sınıf,3
+20 hedef + 80 çeldirici,paella,chicken biryani,çeldirici,3
+20 hedef + 80 çeldirici,ramen,pho,hedef sınıf,3
+20 hedef + 80 çeldirici,ramen,hot_and_sour_soup,hedef sınıf,3
+20 hedef + 80 çeldirici,carrot_cake,cheesecake,hedef sınıf,2
+20 hedef + 80 çeldirici,cheesecake,lemon tart,çeldirici,2
+20 hedef + 80 çeldirici,cheesecake,crème caramel,çeldirici,2
+20 hedef + 80 çeldirici,cheesecake,carrot_cake,hedef sınıf,2
+20 hedef + 80 çeldirici,cheesecake,chocolate eclair,çeldirici,2
+20 hedef + 80 çeldirici,creme_brulee,lemon tart,çeldirici,2
+20 hedef + 80 çeldirici,donuts,sesame bagel,çeldirici,2
+20 hedef + 80 çeldirici,escargots,potato gratin,çeldirici,2
+20 hedef + 80 çeldirici,miso_soup,pho,hedef sınıf,2
+20 hedef + 80 çeldirici,miso_soup,hot_and_sour_soup,hedef sınıf,2
+20 hedef + 80 çeldirici,pork_chop,chicken schnitzel,çeldirici,2
+20 hedef + 80 çeldirici,pork_chop,grilled sea bass,çeldirici,2
+20 hedef + 80 çeldirici,beef_carpaccio,eggplant parmesan,çeldirici,1
+20 hedef + 80 çeldirici,beef_carpaccio,beef_tartare,hedef sınıf,1
+20 hedef + 80 çeldirici,beef_tartare,moussaka,çeldirici,1
+20 hedef + 80 çeldirici,beef_tartare,potato rösti,çeldirici,1
+20 hedef + 80 çeldirici,caesar_salad,waldorf salad,çeldirici,1
+20 hedef + 80 çeldirici,caprese_salad,beef_tartare,hedef sınıf,1
+20 hedef + 80 çeldirici,caprese_salad,waldorf salad,çeldirici,1
+20 hedef + 80 çeldirici,caprese_salad,stuffed bell peppers,çeldirici,1
+20 hedef + 80 çeldirici,caprese_salad,beef_carpaccio,hedef sınıf,1
+20 hedef + 80 çeldirici,carrot_cake,chicken satay,çeldirici,1
+20 hedef + 80 çeldirici,carrot_cake,coconut pudding,çeldirici,1
+20 hedef + 80 çeldirici,cheesecake,pecan pie,çeldirici,1
+20 hedef + 80 çeldirici,cheesecake,blueberry muffin,çeldirici,1
+20 hedef + 80 çeldirici,cheesecake,quiche lorraine,çeldirici,1
+20 hedef + 80 çeldirici,cheesecake,coconut pudding,çeldirici,1
+20 hedef + 80 çeldirici,cheesecake,spanakorizo,çeldirici,1
+20 hedef + 80 çeldirici,creme_brulee,rice pudding,çeldirici,1
+20 hedef + 80 çeldirici,creme_brulee,polenta,çeldirici,1
+20 hedef + 80 çeldirici,creme_brulee,crème caramel,çeldirici,1
+20 hedef + 80 çeldirici,croque_madame,potato gratin,çeldirici,1
+20 hedef + 80 çeldirici,cup_cakes,blueberry muffin,çeldirici,1
+20 hedef + 80 çeldirici,donuts,strawberry_shortcake,hedef sınıf,1
+20 hedef + 80 çeldirici,donuts,soft pretzel,çeldirici,1
+20 hedef + 80 çeldirici,donuts,arancini,çeldirici,1
+20 hedef + 80 çeldirici,donuts,crème caramel,çeldirici,1
+20 hedef + 80 çeldirici,donuts,corn fritters,çeldirici,1
+20 hedef + 80 çeldirici,donuts,chocolate eclair,çeldirici,1
+20 hedef + 80 çeldirici,escargots,grilled sea bass,çeldirici,1
+20 hedef + 80 çeldirici,escargots,creme_brulee,hedef sınıf,1
+20 hedef + 80 çeldirici,escargots,cheese fondue,çeldirici,1
+20 hedef + 80 çeldirici,escargots,stuffed grape leaves,çeldirici,1
+20 hedef + 80 çeldirici,escargots,split pea soup,çeldirici,1
+20 hedef + 80 çeldirici,hot_and_sour_soup,goulash,çeldirici,1
+20 hedef + 80 çeldirici,paella,vegetable biryani,çeldirici,1
+20 hedef + 80 çeldirici,pho,miso_soup,hedef sınıf,1
+20 hedef + 80 çeldirici,pho,hot_and_sour_soup,hedef sınıf,1
+20 hedef + 80 çeldirici,pho,cheesecake,hedef sınıf,1
+20 hedef + 80 çeldirici,pork_chop,poached pears,çeldirici,1
+20 hedef + 80 çeldirici,pork_chop,lamb kebab,çeldirici,1
+20 hedef + 80 çeldirici,pork_chop,chicken satay,çeldirici,1
+20 hedef + 80 çeldirici,pork_chop,waldorf salad,çeldirici,1
+20 hedef + 80 çeldirici,pork_chop,croque_madame,hedef sınıf,1
+20 hedef + 80 çeldirici,pork_chop,roast chicken,çeldirici,1
+20 hedef + 80 çeldirici,ramen,miso_soup,hedef sınıf,1
+20 hedef + 80 çeldirici,strawberry_shortcake,cherry strudel,çeldirici,1
+20 hedef + 80 çeldirici,strawberry_shortcake,chocolate eclair,çeldirici,1
