@@ -733,7 +733,7 @@ def write_results_markdown(
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="YZM 411 Grup 10 - Uye 3 Deney Pipeline")
-    parser.add_argument("--splits-path", type=Path, default=Path("results/member3_d1/splits.json"), help="Uye 1 split JSON yolu")
+    parser.add_argument("--splits-path", type=Path, default=Path("member 3/splits.json"), help="Uye 1 split JSON yolu")
     parser.add_argument("--data-root", type=Path, default=Path("data"), help="Food-101 goruntulerinin kok dizini")
     parser.add_argument("--tr-map-json", type=Path, default=None, help="Opsiyonel ozel EN->TR sinif esleme JSON dosyasi")
     parser.add_argument("--en-template", type=str, default="{}", help="Adim 3 en iyi Ingilizce sablon")

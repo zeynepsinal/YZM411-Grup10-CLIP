@@ -1,6 +1,6 @@
 # Üye 3 – Çalıştırma Öncesi Tahminler (Pre-Run Predictions)
 
-> **Önemli Git Kuralı:** Bu dosya, deney kodları (`results/member3_d1/member3_pipeline.py`) çalıştırılmadan ve deney çıktıları üretilmeden **önce ayrı bir commit** olarak depoya eklenmelidir (`git add results/member3_d1/predictions_member3.md && git commit -m "member 3: add pre-experiment predictions"`).
+> **Önemli Git Kuralı:** Bu dosya, deney kodları (`member 3/member3_pipeline.py`) çalıştırılmadan ve deney çıktıları üretilmeden **önce ayrı bir commit** (`33fb7fd`) olarak depoya eklenmiştir.
 
 ## Adım 5 – Dil Etkisi (Türkçe vs. İngilizce)
 `openai/clip-vit-base-patch16` modeli ağırlıklı olarak İngilizce görüntü-metin çiftleriyle ön-eğitildiği için, aynı 20 sınıfın Türkçe adları ve Türkçe istem şablonu kullanıldığında kontrol kümesinde doğruluk (`Accuracy`) ve `macro-F1` skorlarının İngilizce en iyi şablona kıyasla belirgin biçimde (yaklaşık 15–30 puan) düşmesini bekliyorum. Özellikle İngilizcede sık geçmeyen veya Türkçe morfolojik/diyakritik (`ç, ğ, ı, ö, ş, ü`) eklerle token parçalanmasına uğrayan özgün yemek adlarında sınıf bazlı doğruluğun en sert şekilde bozulacağını öngörüyorum.

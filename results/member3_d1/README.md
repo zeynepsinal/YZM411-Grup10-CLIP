@@ -10,15 +10,18 @@
 - **Hata İncelemesi – Sonraki Kontrol (Yatay Çevirme TTA):** `95.50%` Accuracy / `95.51%` macro-F1 (`-0.10 puan` fark).
 
 ## Dosyalar
-- [Çalıştırma öncesi tahminler (ayrı commit)](predictions_member3.md)
-- [Deney sonuçları tablosu](results_member3.md)
-- [Bireysel çalışma notu ve Yapay Zekâ Beyanı](member3_individual_note.md)
-- [Çalıştırılabilir deney akışı (`member3_pipeline.py`)](member3_pipeline.py)
+### Deney Sonuçları (`results/member3_d1/`)
+- [Deney sonuçları tablosu (`results_member3.md`)](results_member3.md)
 - [Yapılandırılmış deney günlüğü (`member3_run_log.json`)](member3_run_log.json)
-- [Ortak bölme JSON'ı (`splits.json`)](splits.json)
 - [Kontrol kümesi hata görselleri (`errors/`)](errors/)
+
+### Kod, Bölme ve Bireysel Belgeler (`member 3/`)
+- [Çalıştırma öncesi tahminler (ayrı commit)](../../member%203/predictions_member3.md)
+- [Bireysel çalışma notu ve Yapay Zekâ Beyanı](../../member%203/member3_individual_note.md)
+- [Çalıştırılabilir deney akışı (`member3_pipeline.py`)](../../member%203/member3_pipeline.py)
+- [Ortak bölme JSON'ı (`splits.json`)](../../member%203/splits.json)
 
 ## Tekrar Çalıştırma (Depo Kökünden)
 ```powershell
-python results/member3_d1/member3_pipeline.py --splits-path results/member3_d1/splits.json --data-root data --en-template "{}" --tr-template "{}" --write-results-md
+python "member 3/member3_pipeline.py" --splits-path "member 3/splits.json" --data-root data --en-template "{}" --tr-template "{}" --write-results-md
 ```
