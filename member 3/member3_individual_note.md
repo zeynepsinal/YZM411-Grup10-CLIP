@@ -14,12 +14,6 @@ Türkçe sıfır-atış doğruluğundaki -44.00 puanlık sert düşüş, CLIP me
 
 **Hata İncelemesi ve Sonraki Kontrol:** Kontrol kümesinden `results/member3_d1/errors/` içine kaydedilen iki örnek incelendiğinde, `err_1_linear_probe_true-pho_pred-miso_soup_898135.jpg` (`pho/898135`, gerçek: `pho`, tahmin: `miso_soup`, güven: `0.2197`) görüntüsünün erişte ve etleri kadraj dışında bırakan aşırı yakın et suyu çekimi olması, `err_2_linear_probe_true-miso_soup_pred-hot_and_sour_soup_3798289.jpg` (`miso_soup/3798289`, gerçek: `miso_soup`, tahmin: `hot_and_sour_soup`, güven: `0.2091`) görüntüsünün ise küp tofu ve mantar parçaları nedeniyle `hot_and_sour_soup` ile yüksek görsel doku benzerliği taşıması yüzünden karıştırıldığı görüldü. Kadraj ve sunum açısı kaynaklı sınır hatalarını azaltmak amacıyla dondurulmuş `C=1.0` başlığı üzerinde **Yatay Çevirme TTA** (orijinal + yatay çevrilmiş gömme ortalaması, `202.16s`) sonraki kontrol olarak çalıştırıldı; kontrol kümesinde `95.50%` Accuracy / `95.51%` macro-F1 (`-0.10 puan` fark) ölçülerek kalan hataların yönelimden ziyade yakın kadraj ve çorba sınıfları arasındaki ince görsel doku örtüşmesinden kaynaklandığı doğrulandı.
 
-## 4. Hazır Model Kontrolü (Ders Slaytı 69)
-1. **Ön işleme ağırlıkla uyumlu mu?** Evet, `CLIPProcessor.from_pretrained("openai/clip-vit-base-patch16")` kullanılmıştır.
-2. **Çıktıdaki sınıf kimliği hangi etikete ait?** Ortak 20 sınıflık `selected_classes.json` sırasıyla `0..19` indekslerine eşlidir.
-3. **`eval()` ve `inference_mode()` doğru yerde mi?** Evet, tüm görsel/metin çıkarımlarında `model.eval()` ve `with torch.inference_mode():` aktiftir.
-4. **Kutu hangi görüntü ölçeğine ait? / 5. Maske sürekli skor mu, sınıf kimliği mi?** Bu görev görüntü sınıflandırma olduğu için sınırlayıcı kutu ve segmentasyon maskesi üretilmez (uygulanmaz).
-
 ---
 
 ## Yapay Zekâ Beyanı
